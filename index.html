@@ -50,9 +50,9 @@ body[data-page="home"] #home{display:block}
 
 #home h1 span{display:inline-block}
 .hov{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;cursor:pointer;border:0;border-radius:999px;padding:0 22px;background:var(--c,rgba(255,255,255,.7));color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.3);font-family:inherit;display:flex;align-items:center;gap:6px;box-shadow:0 2px 10px rgba(90,70,120,.18);overflow:hidden}
-.hov .hvL{flex:none;width:62px;text-align:left;font-size:13px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hov .hvR{flex:1;min-width:0;height:100%;display:flex;justify-content:center;align-items:center;gap:2px;padding:6px 0}
-.hov .hvR img{height:100%;width:auto;max-width:33%;object-fit:contain;filter:drop-shadow(0 1px 1px rgba(0,0,0,.2))}
+.hov .hvL{flex:none;width:6em;text-align:left;font-size:13px;font-weight:800;white-space:nowrap}
+.hov .hvR{flex:1;min-width:0;height:100%;display:flex;justify-content:center;align-items:center;gap:2px}
+.hov .hvR img{flex:none;width:var(--ph,44px);height:var(--ph,44px);object-fit:contain;filter:drop-shadow(0 1px 1px rgba(0,0,0,.2))}
 .hov.lt{color:#4a4020;text-shadow:none}
 .hov.lt .hvR img{filter:none}
 #homeMon{display:none!important;position:absolute;left:0;top:84%;transform:translateY(-50%);display:flex;align-items:center;justify-content:flex-end;pointer-events:none}
@@ -841,7 +841,7 @@ function placeHome(){
   if(!t||current!=='home')return;
   const W=h.clientWidth||window.innerWidth,H=h.clientHeight||window.innerHeight;
   const desk=W>=900&&W>H;
-  const put=(el,cx,cy,w,hgt)=>{el.style.width=Math.round(w)+'px';el.style.height=Math.round(hgt)+'px';el.style.left=Math.round(cx)+'px';el.style.top=Math.round(cy)+'px'};
+  const put=(el,cx,cy,w,hgt)=>{el.style.setProperty('--ph',Math.floor(Math.min(hgt*.62,(w-44-78-6-4)/3))+'px');el.style.width=Math.round(w)+'px';el.style.height=Math.round(hgt)+'px';el.style.left=Math.round(cx)+'px';el.style.top=Math.round(cy)+'px'};
   const fit=(tw,cy)=>{hh.style.fontSize='100px';const w0=t.getBoundingClientRect().width||1;hh.style.fontSize=Math.min(100*tw/w0,120)+'px';hh.style.top=Math.round(cy)+'px';hh.style.transform='translateY(-50%)'};
   const ov=[$('#homeEv'),$('#homeRaid'),$('#homeMax')];
   if(!desk){
@@ -851,15 +851,15 @@ function placeHome(){
     document.body.style.setProperty('--bx',Math.round(X(927))+'px');
     document.body.style.setProperty('--by',Math.round(Y(578))+'px');
     fit(790*sc*.95,Y(835));
-    [[1232],[1554],[1875]].forEach((a,i)=>put(ov[i],X(600),Y(a[0]),740*sc,220*sc));
+    [[1232],[1554],[1875]].forEach((a,i)=>put(ov[i],X(600),Y(a[0]),840*sc,220*sc));
   }else{
     // 電腦：依手機版的排法放在畫面中央
     const tw=Math.min(W*.34,520),cy=H*.27;
     document.body.style.setProperty('--bx',Math.round(W/2+tw/2+60)+'px');
     document.body.style.setProperty('--by',Math.round(cy-90)+'px');
     fit(tw,cy);
-    const oh=Math.min(H*.13,150),ow=Math.min(oh/.385,W*.3);
-    [.5,.65,.8].forEach((f,i)=>put(ov[i],W/2,H*f,ow,ow*.385));
+    const oh=Math.min(H*.13,150),ow=Math.min(Math.max(oh/.385,340),W*.4);
+    [.5,.65,.8].forEach((f,i)=>put(ov[i],W/2,H*f,ow,Math.min(ow*.36,H*.13)));
   }
 }
 function renderMon(){
