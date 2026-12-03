@@ -29,8 +29,8 @@ button{font-family:inherit;cursor:pointer}
 /* ---------- 背景 ---------- */
 #bg{position:absolute;left:0;top:0;width:100%;height:100vh;height:100lvh;overflow:hidden;background:#eef4fb}
 #bgHome,#bgPage{position:absolute;left:0;top:0;width:100%;height:100%;background-size:cover;background-position:center center;background-repeat:no-repeat;transition:opacity .25s}
-#bgHome{background-image:url(home.jpg)}
-#bgPage{background-image:url(bg2.jpg)}
+#bgHome,#bgPage{background-image:url(bg_m.jpg)}
+@media (min-width:900px) and (orientation:landscape){#bgHome,#bgPage{background-image:url(bg_d.jpg)}}
 body[data-page="home"] #bgPage{opacity:0}
 body:not([data-page="home"]) #bgPage{opacity:.5}
 body:not([data-page="home"]) #bgHome{opacity:0}
@@ -43,21 +43,21 @@ body[data-page="home"] #home{display:block}
 #home h1{
   position:absolute;left:0;right:0;top:26%;margin:0;text-align:center;white-space:nowrap;
   font-family:"Fredoka","Baloo 2","Arial Rounded MT Bold","Hiragino Maru Gothic ProN","Varela Round",sans-serif;font-weight:700;font-size:clamp(52px,19vw,92px);letter-spacing:2px;
-  color:#46706e;
-  -webkit-text-stroke:7px rgba(255,255,255,.92);paint-order:stroke fill;
-  text-shadow:0 2px 0 rgba(255,255,255,.7),0 3px 10px rgba(50,80,70,.28);
+  color:#7a6592;
+  -webkit-text-stroke:7px rgba(255,255,255,.95);paint-order:stroke fill;
+  text-shadow:0 2px 0 rgba(255,255,255,.7),0 3px 10px rgba(90,70,120,.25);
 }
 
 #home h1 span{display:inline-block}
-#homeEv{position:absolute;left:50%;top:84%;transform:translateY(-50%);pointer-events:auto;cursor:pointer;border:0;border-radius:999px;padding:8px 14px;background:var(--c,rgba(255,255,255,.7));color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.3);font-family:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;min-height:54px;max-width:94vw;text-align:center;box-shadow:0 2px 10px rgba(40,60,40,.15);line-height:1.3}
+.hov{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;cursor:pointer;border:0;border-radius:999px;padding:0 12px;background:var(--c,rgba(255,255,255,.7));color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.3);font-family:inherit;display:flex;align-items:center;gap:6px;box-shadow:0 2px 10px rgba(90,70,120,.18);overflow:hidden}
+.hov .hvL{flex:none;max-width:48%;font-size:14px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hov .hvR{flex:1;min-width:0;height:100%;display:flex;justify-content:flex-end;align-items:center;gap:2px;padding:6px 0}
+.hov .hvR img{height:100%;width:auto;max-width:33%;object-fit:contain;filter:drop-shadow(0 1px 1px rgba(0,0,0,.2))}
+.hov.lt{color:#4a4020;text-shadow:none}
+.hov.lt .hvR img{filter:none}
 #homeMon{display:none!important;position:absolute;left:0;top:84%;transform:translateY(-50%);display:flex;align-items:center;justify-content:flex-end;pointer-events:none}
 #homeMon img{max-width:100%;max-height:100%;object-fit:contain;display:block;filter:drop-shadow(0 2px 3px rgba(40,60,40,.25))}
 #homeMon:not(.on){display:none}
-#homeEv.lt{color:#4a4020;text-shadow:none}
-#homeEv .evL1{font-size:14px;font-weight:800}
-#homeEv .evL{font-size:13px}
-#homeEv div{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#homeEv:empty{display:none}
 /* ---------- 寶貝球與選單 ---------- */
 #ballBtn{
   position:absolute;top:var(--top);width:52px;height:52px;padding:0;border:0;border-radius:50%;background:none;z-index:30;
@@ -273,7 +273,7 @@ body:not([data-page="home"]) #page{display:flex}
 
 <div id="bg"><div id="bgHome"></div><div id="bgPage"></div><div id="veil"></div></div>
 
-<div id="home"><h1><span id="ttl"><span id="tPo">Po</span><span id="tKe">keLog</span></span></h1><div id="homeMon"><img id="homeMonImg" alt=""></div><button id="homeEv" type="button" aria-label="前往活動頁面"></button></div>
+<div id="home"><h1><span id="ttl"><span id="tPo">Po</span><span id="tKe">keLog</span></span></h1><div id="homeMon"><img id="homeMonImg" alt=""></div><button id="homeEv" class="hov" type="button" aria-label="前往活動頁面"></button><button id="homeRaid" class="hov" type="button" aria-label="前往團體戰"></button><button id="homeMax" class="hov" type="button" aria-label="前往極巨戰"></button></div>
 <div id="page"></div>
 
 <button id="ballBtn" aria-label="主選單"></button>
@@ -421,7 +421,7 @@ function go(id){
   current=id;
   document.body.dataset.page=id;
   closeMenu();applyBall();
-  if(id==='home'){$('#page').innerHTML='';renderHome();return}
+  if(id==='home'){$('#page').innerHTML='';renderHome();homeKick();return}
   const p=PAGES.find(x=>x.id===id);
   if(id==='rank'){UI.filter=null;UI.q=''}
   if(id==='boss')UI.bq=''
@@ -788,17 +788,41 @@ function orderEvents(arr){
   const now=Date.now(),by=(a,b)=>a.start<b.start?-1:a.start>b.start?1:(a.end<b.end?-1:a.end>b.end?1:0);
   return arr.filter(e=>!isExpired(e,now)).sort(by).concat(arr.filter(e=>isExpired(e,now)).sort(by));
 }
+function homeKick(){
+  goSync(false);
+  if(!PK.list)pkLoad().then(()=>{if(current==='home')renderHome()}).catch(()=>{});
+}
+// 首頁三顆橢圓：關注活動（日期＋照片）、五星團體戰、五星極巨戰（標籤＋最多三張照片）
+function homeRaidImgs(){
+  const seen={},out=[];
+  GO.raids.filter(b=>!b.max&&raidStar(b)==='5'&&!isMega(b)&&b.image)
+    .sort((a,b)=>isShadow(a)-isShadow(b))
+    .forEach(b=>{const k=nk(String(b.name).replace(/^shadow\s+/i,'').replace(/\s*\(.*\)\s*$/,''));if(seen[k]||out.length>=3)return;seen[k]=1;out.push(b.image)});
+  return out;
+}
+function homeMaxImgs(){
+  if(!PK.list&&!GO.pgaMax)return [];
+  const out=[];
+  try{maxActiveAll().all.filter(b=>b.star===5&&b.image).forEach(b=>{if(out.length<3&&!out.includes(b.image))out.push(b.image)})}catch(e){}
+  return out;
+}
 function renderHome(){
   const box=$('#homeEv');if(!box)return;
+  const imgs=a=>a.map(p=>`<img src="${esc(p)}" alt="">`).join('');
   const e=orderEvents(DB.events)[0];
   if(!e){
-    box.className='lt';box.style.setProperty('--c','rgba(255,255,255,.7)');
-    box.innerHTML='<div class="evL1">還沒有活動</div><div class="evL">點這裡新增</div>';
+    box.className='hov lt';box.style.setProperty('--c','rgba(255,255,255,.7)');
+    box.innerHTML='<span class="hvL">還沒有活動</span><span class="hvR"></span>';
   }else{
-    box.className=isLight(e.color)?'lt':'';
+    box.className='hov'+(isLight(e.color)?' lt':'');
     box.style.setProperty('--c',rgba(e.color,isExpired(e)?.5:.7));
-    box.innerHTML=evLines(e);
+    box.innerHTML=`<span class="hvL">${esc(dateText(e))}</span><span class="hvR">${imgs(evPhotos(e).slice(0,3))}</span>`;
   }
+  const r=$('#homeRaid'),m=$('#homeMax');
+  r.className='hov';r.style.setProperty('--c','rgba(201,127,152,.78)');
+  r.innerHTML=`<span class="hvL">Raid</span><span class="hvR">${imgs(homeRaidImgs())}</span>`;
+  m.className='hov';m.style.setProperty('--c','rgba(131,132,178,.8)');
+  m.innerHTML=`<span class="hvL">Max</span><span class="hvR">${imgs(homeMaxImgs())}</span>`;
   placeHome();
 }
 // 每天隨機一隻（每輪 n 天各出現一次，連續兩天不會重複）
@@ -813,21 +837,30 @@ function monIndex(n){
 }
 // 版面：寶可夢對齊「Po」，活動框對齊「keLog」，兩者之間留一點空隙；垂直放在草地偏上的位置
 function placeHome(){
-  const t=$('#ttl'),o=$('#homeEv'),h=$('#home'),hh=$('#home h1');
-  if(!t||!o||current!=='home')return;
+  const t=$('#ttl'),h=$('#home'),hh=$('#home h1');
+  if(!t||current!=='home')return;
   const W=h.clientWidth||window.innerWidth,H=h.clientHeight||window.innerHeight;
-  // 背景圖 1000x2168，cover 置中；下列座標是照使用者標記的位置換算到圖上
-  const IW=1000,IH=2168,sc=Math.max(W/IW,H/IH),ox=(W-IW*sc)/2,oy=(H-IH*sc)/2;
-  const X=v=>ox+v*sc,Y=v=>oy+v*sc;
-  document.body.style.setProperty('--bx',Math.round(X(781))+'px');
-  document.body.style.setProperty('--by',Math.round(Y(425))+'px');
-  const tw=871*sc;hh.style.fontSize='100px';
-  const w0=t.getBoundingClientRect().width||1;
-  hh.style.fontSize=Math.min(100*tw*.9/w0,110)+'px';
-  hh.style.top=(Math.round(Y(799))-15)+'px';hh.style.transform='translateY(-50%)';
-  const cw=Math.min(635*sc,W-24);
-  o.style.width=Math.round(cw)+'px';o.style.left=Math.round(X(444)-cw/2)+'px';
-  o.style.top=Math.round(Y(1840))+'px';o.style.transform='translateY(-50%)';
+  const desk=W>=900&&W>H;
+  const put=(el,cx,cy,w,hgt)=>{el.style.width=Math.round(w)+'px';el.style.height=Math.round(hgt)+'px';el.style.left=Math.round(cx)+'px';el.style.top=Math.round(cy)+'px'};
+  const fit=(tw,cy)=>{hh.style.fontSize='100px';const w0=t.getBoundingClientRect().width||1;hh.style.fontSize=Math.min(100*tw/w0,120)+'px';hh.style.top=Math.round(cy)+'px';hh.style.transform='translateY(-50%)'};
+  const ov=[$('#homeEv'),$('#homeRaid'),$('#homeMax')];
+  if(!desk){
+    // 手機：背景圖 1179x2556，cover 置中；座標是照使用者標記的位置換算到圖上
+    const IW=1179,IH=2556,sc=Math.max(W/IW,H/IH),ox=(W-IW*sc)/2,oy=(H-IH*sc)/2;
+    const X=v=>ox+v*sc,Y=v=>oy+v*sc;
+    document.body.style.setProperty('--bx',Math.round(X(927))+'px');
+    document.body.style.setProperty('--by',Math.round(Y(578))+'px');
+    fit(790*sc*.95,Y(835));
+    [[598,1232,585,225],[610,1535,560,215],[618,1875,575,220]].forEach((a,i)=>put(ov[i],X(a[0]),Y(a[1]),a[2]*sc,a[3]*sc));
+  }else{
+    // 電腦：依手機版的排法放在畫面中央
+    const tw=Math.min(W*.34,520),cy=H*.27;
+    document.body.style.setProperty('--bx',Math.round(W/2+tw/2+60)+'px');
+    document.body.style.setProperty('--by',Math.round(cy-90)+'px');
+    fit(tw,cy);
+    const oh=Math.min(H*.13,150),ow=Math.min(oh/.385,W*.3);
+    [.5,.65,.8].forEach((f,i)=>put(ov[i],W/2,H*f,ow,ow*.385));
+  }
 }
 function renderMon(){
   const m=$('#homeMon');if(!m)return;
@@ -837,6 +870,8 @@ function renderMon(){
   if(img.getAttribute('src')!==src){img.onload=placeHome;img.src=src}
 }
 $('#homeEv').addEventListener('click',()=>go('events'));
+$('#homeRaid').addEventListener('click',()=>{UI.bossMode='team';UI.bStars=[];UI.bKinds=[];go('boss')});
+$('#homeMax').addEventListener('click',()=>{UI.bossMode='max';UI.bStars=[];UI.bKinds=[];go('boss')});
 window.addEventListener('resize',placeHome);
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(placeHome);
 
@@ -1228,6 +1263,7 @@ async function goSync(force){
   return GO.busy;
 }
 function goRefresh(){
+  if(current==='home'){renderHome();return}
   const p=PAGES.find(x=>x.id===current);
   if(!p)return;
   if(p.id==='boss'){const l=$('#page .list');const st=l?l.scrollTop:0;renderBoss($('#page'),p,true);const l2=$('#page .list');if(l2)l2.scrollTop=st}
@@ -1455,15 +1491,19 @@ function bossPass(b){
   }
   return true;
 }
-function bossListHtml(){
-  const isMax=UI.bossMode==='max';
-  const raid=GO.raids.filter(b=>!b.max&&bossPass(b)).sort((a,b)=>(+raidStar(b)-+raidStar(a))||(kindRank(a)-kindRank(b)));
-  // 進行中 = 資料來源的極巨 Boss + 已開始的極巨活動標題（兩邊同一隻只留資料來源那張）
+// 進行中的極巨 Boss（資料來源 + 已開始的極巨活動標題，兩邊同一隻只留資料來源那張）
+function maxActiveAll(){
   const mkey=b=>nk(String(b.name).replace(/^(gigantamax|dynamax|eternamax)\s+/i,''))+(isGmax(b)?'g':'d');
   const seen={},mxAll=[];
   // 標題轉來的卡片沒有括弧形態，所以只要資料來源有任何同名形態（例如 Toxtricity (Amped)）就算重複
   const dup=(b,k)=>seen[k]||(!b.star&&Object.keys(seen).some(x=>x.slice(-1)===k.slice(-1)&&x.indexOf(k.slice(0,-1))===0));
   GO.raids.filter(b=>b.max).concat(GO.pgaMax?GO.pgaMax.map(fillMax).sort((x,y)=>(y.star||0)-(x.star||0)):[],maxBosses(false)).forEach(b=>{const k=mkey(b);if(dup(b,k))return;seen[k]=1;mxAll.push(b)});
+  return {all:mxAll,dup,mkey};
+}
+function bossListHtml(){
+  const isMax=UI.bossMode==='max';
+  const raid=GO.raids.filter(b=>!b.max&&bossPass(b)).sort((a,b)=>(+raidStar(b)-+raidStar(a))||(kindRank(a)-kindRank(b)));
+  const {all:mxAll,dup,mkey}=maxActiveAll();
   const mx=mxAll.filter(bossPass);
   const soon=(UI.bStars.length||UI.bKinds.length)?[]:maxBosses(true).filter(b=>!dup(b,mkey(b))&&bossQ(b));
   const sec=(t,a,off)=>a.length?`<div class="bHd">${t}</div>`+a.map((b,i)=>bossCard(b,off+i)).join(''):'';
@@ -1628,7 +1668,7 @@ $('#importFile').addEventListener('change',e=>{
 /* ================= 啟動 ================= */
 applyBall();
 go('home');
-initDB().then(()=>{if(current!=='home'){const p=PAGES.find(x=>x.id===current);p.render($('#page'),p)}else renderHome()});
+initDB().then(()=>{if(current!=='home'){const p=PAGES.find(x=>x.id===current);p.render($('#page'),p)}else{renderHome();homeKick()}});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){if(ballDay!==todayStr())applyBall();if(current==='home')renderHome()}});
 })();
 </script>
