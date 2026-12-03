@@ -1198,7 +1198,10 @@ async function goSync(force){
   GO.msg='更新活動資料中…';goRefresh();
   GO.busy=(async()=>{
     try{
-      const [ev,ra,pg,ly,lc]=await Promise.all([fetchAny(GO_SRC('events'),'json'),fetchAny(GO_SRC('raids'),'json').catch(()=>null),fetchAny(PGA,'json').catch(()=>null),fetchAny(LILY,'json').catch(()=>null),fetchAny(LOCAL.map(u=>u+'?t='+Math.floor(Date.now()/60000)),'json').catch(()=>null)]);
+      const [ev,ra0,pg,ly,lc,lr]=await Promise.all([fetchAny(GO_SRC('events'),'json'),fetchAny(GO_SRC('raids'),'json').catch(()=>null),fetchAny(PGA,'json').catch(()=>null),fetchAny(LILY,'json').catch(()=>null),fetchAny(LOCAL.map(u=>u+'?t='+Math.floor(Date.now()/60000)),'json').catch(()=>null),fetchAny(['data/raids.json?t='+Math.floor(Date.now()/60000)],'json').catch(()=>null)]);
+      // 團體戰 Boss：優先用本站每小時爬 LeekDuck 的 data/raids.json，沒有或空的才退回 ScrapedDuck
+      const lrItems=lr&&Array.isArray(lr.items)?lr.items:[];
+      const ra=lrItems.length?lrItems:ra0;GO.raidSrc=lrItems.length?'LeekDuck':'ScrapedDuck';GO.raidUpd=lrItems.length?lr.updated:'';
       GO.pgaMax=pg?pgaMax(pg):[];
       const lyMax=ly?pgaMax(ly):[];
       if(!GO.pgaMax.length)GO.pgaMax=lyMax;
@@ -1211,6 +1214,7 @@ async function goSync(force){
         'maxbattles.json：'+(pg?('筆數 '+GO.pgaMax.length+'；原始內容 '+JSON.stringify(pg).slice(0,700)):'取不到（網路/CORS）'),
         '本站 data/maxbattles.json：'+(lc?('筆數 '+lcMax.length+'；更新 '+(lc.updated||'?')):'取不到（尚未產生）'),
         'lily-dex-api：'+(ly?('筆數 '+lyMax.length+'；原始內容 '+JSON.stringify(ly).slice(0,700)):'取不到（網路/CORS）'),
+        '團體戰資料來源：'+GO.raidSrc+(GO.raidUpd?'（'+GO.raidUpd+'）':'')+'；筆數 '+(ra||[]).length,
         '極巨活動日期：'+(ev||[]).filter(e=>/dynamax|gigantamax|eternamax/i.test(e.name||'')).map(e=>e.name+' '+e.start+'~'+e.end).join(' ; ')
       ].join('\n');
       GO.events=goNorm(ev);

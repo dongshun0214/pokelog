@@ -1,4 +1,4 @@
-name: Update max battles
+name: Update max battles and raids
 on:
   schedule:
     - cron: "0 * * * *"
@@ -15,11 +15,14 @@ jobs:
           python-version: "3.12"
       - run: pip install requests beautifulsoup4
       - run: python scripts/scrape_snacknap.py
+        continue-on-error: true
+      - run: python scripts/scrape_leekduck_raids.py
+        continue-on-error: true
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/maxbattles.json
+          git add -A data
           git diff --cached --quiet && exit 0
           git commit -m "Update max battles"
           git push
