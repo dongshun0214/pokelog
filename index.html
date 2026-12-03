@@ -49,13 +49,18 @@ body[data-page="home"] #home{display:block}
 }
 
 #home h1 span{display:inline-block}
-.hov{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;cursor:pointer;border:0;border-radius:999px;padding:0 22px;background:var(--c,rgba(255,255,255,.7));color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.3);font-family:inherit;display:flex;align-items:center;gap:6px;box-shadow:0 2px 10px rgba(90,70,120,.18);overflow:hidden}
-.hov .hvL{flex:none;width:6em;text-align:left;font-size:13px;font-weight:800;white-space:nowrap}
-.hov .hvR{flex:1;min-width:0;height:100%;display:flex;justify-content:center;align-items:center;gap:2px}
-.hov .hvR img{flex:none;width:var(--ph,44px);height:var(--ph,44px);object-fit:contain;filter:drop-shadow(0 1px 1px rgba(0,0,0,.2))}
-.hov.ev .hvR img{padding:5%;box-sizing:border-box}
-.hov.lt{color:#4a4020;text-shadow:none}
-.hov.lt .hvR img{filter:none}
+#homeQuiz{position:absolute;transform:translateX(-50%);pointer-events:auto;display:flex;flex-direction:column;gap:8px;padding:14px 14px 12px;border-radius:22px;background:rgba(255,255,255,.74);box-shadow:0 4px 18px rgba(90,70,120,.18);color:#4a3f5c;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+#homeQuiz:empty{display:none}
+#homeQuiz .qTag{font-size:11px;font-weight:800;letter-spacing:1px;color:#8a77a8}
+#homeQuiz .qQ{font-size:15px;font-weight:800;line-height:1.4}
+#homeQuiz .qOpt{display:flex;gap:8px;align-items:flex-start;width:100%;text-align:left;border:1.5px solid #ddd3ea;background:rgba(255,255,255,.9);color:#4a3f5c;border-radius:14px;padding:8px 10px;font-size:14px;line-height:1.35}
+#homeQuiz .qOpt b{flex:none;color:#8a77a8}
+#homeQuiz .qOpt.ok{background:#c9e8d0;border-color:#6bb37d}
+#homeQuiz .qOpt.no{background:#f6cfd3;border-color:#d9737f;opacity:.75}
+#homeQuiz .qOpt:disabled{cursor:default}
+#homeQuiz .qMsg{font-size:13px;font-weight:800}
+#homeQuiz .qMsg.ok{color:#3f8a55}#homeQuiz .qMsg.no{color:#c0505e}
+#homeQuiz .qExp{font-size:13px;line-height:1.5;background:rgba(201,232,208,.5);border-radius:12px;padding:8px 10px}
 #homeMon{display:none!important;position:absolute;left:0;top:84%;transform:translateY(-50%);display:flex;align-items:center;justify-content:flex-end;pointer-events:none}
 #homeMon img{max-width:100%;max-height:100%;object-fit:contain;display:block;filter:drop-shadow(0 2px 3px rgba(40,60,40,.25))}
 #homeMon:not(.on){display:none}
@@ -274,7 +279,7 @@ body:not([data-page="home"]) #page{display:flex}
 
 <div id="bg"><div id="bgHome"></div><div id="bgPage"></div><div id="veil"></div></div>
 
-<div id="home"><h1><span id="ttl"><span id="tPo">Po</span><span id="tKe">keLog</span></span></h1><div id="homeMon"><img id="homeMonImg" alt=""></div><button id="homeEv" class="hov" type="button" aria-label="前往活動頁面"></button><button id="homeRaid" class="hov" type="button" aria-label="前往團體戰"></button><button id="homeMax" class="hov" type="button" aria-label="前往極巨戰"></button></div>
+<div id="home"><h1><span id="ttl"><span id="tPo">Po</span><span id="tKe">keLog</span></span></h1><div id="homeMon"><img id="homeMonImg" alt=""></div><div id="homeQuiz"></div></div>
 <div id="page"></div>
 
 <button id="ballBtn" aria-label="主選單"></button>
@@ -422,7 +427,7 @@ function go(id){
   current=id;
   document.body.dataset.page=id;
   closeMenu();applyBall();
-  if(id==='home'){$('#page').innerHTML='';renderHome();homeKick();return}
+  if(id==='home'){$('#page').innerHTML='';renderHome();return}
   const p=PAGES.find(x=>x.id===id);
   if(id==='rank'){UI.filter=null;UI.q=''}
   if(id==='boss')UI.bq=''
@@ -789,41 +794,45 @@ function orderEvents(arr){
   const now=Date.now(),by=(a,b)=>a.start<b.start?-1:a.start>b.start?1:(a.end<b.end?-1:a.end>b.end?1:0);
   return arr.filter(e=>!isExpired(e,now)).sort(by).concat(arr.filter(e=>isExpired(e,now)).sort(by));
 }
-function homeKick(){
-  goSync(false);
-  if(!PK.list)pkLoad().then(()=>{if(current==='home')renderHome()}).catch(()=>{});
+// ---------- 首頁：每日一題 ----------
+const QZ={list:null};
+function parseQuiz(t){
+  const out=[];let c=null;
+  String(t).replace(/\u3000/g,' ').split('\n').map(l=>l.trim()).forEach(l=>{
+    if(!l)return;let m;
+    if((m=l.match(/^\d+[.、．]\s*(.+)$/))&&!/^[A-D][.．、]/.test(l)){c={q:m[1],o:[],a:'',e:''};out.push(c);return}
+    if(!c)return;
+    if((m=l.match(/^([A-D])[.．、]\s*(.*)$/))){c.o.push(m[2]);return}
+    if((m=l.match(/^答案[:：]\s*([A-D])/))){c.a=m[1];return}
+    if((m=l.match(/^解釋[:：]\s*(.*)$/))){c.e=m[1];return}
+    if(c.e)c.e+=l;else if(c.o.length)c.o[c.o.length-1]+=l;else c.q+=l;
+  });
+  return out.filter(x=>x.o.length===4&&x.a&&x.q);
 }
-// 首頁三顆橢圓：關注活動（日期＋照片）、五星團體戰、五星極巨戰（標籤＋最多三張照片）
-function homeRaidImgs(){
-  const seen={},out=[];
-  GO.raids.filter(b=>!b.max&&raidStar(b)==='5'&&b.image)
-    .sort((a,b)=>kindRank(a)-kindRank(b))
-    .forEach(b=>{const k=nk(String(b.name).replace(/^shadow\s+/i,'').replace(/\s*\(.*\)\s*$/,''));if(seen[k]||out.length>=3)return;seen[k]=1;out.push(b.image)});
-  return out;
+function quizLoad(){
+  if(QZ.list||QZ.busy)return;QZ.busy=true;
+  const done=t=>{QZ.busy=false;const l=parseQuiz(t);if(l.length){QZ.list=l;if(current==='home')renderHome()}};
+  fetch('data/quiz.txt?t='+Math.floor(Date.now()/36e5)).then(r=>r.ok?r.text():Promise.reject()).then(t=>{try{localStorage.setItem('pokelog_quiztxt',t)}catch(e){}done(t)})
+    .catch(()=>{let t='';try{t=localStorage.getItem('pokelog_quiztxt')||''}catch(e){}done(t)});
 }
-function homeMaxImgs(){
-  if(!PK.list&&!GO.pgaMax)return [];
-  const out=[];
-  try{maxActiveAll().all.filter(b=>b.star===5&&b.image).forEach(b=>{if(out.length<3&&!out.includes(b.image))out.push(b.image)})}catch(e){}
-  return out;
+function quizState(idx){
+  try{const s=JSON.parse(localStorage.getItem('pokelog_quiz')||'null');if(s&&s.day===todayStr()&&s.idx===idx)return s}catch(e){}
+  return {day:todayStr(),idx,wrong:[],done:false};
 }
+function quizSave(s){try{localStorage.setItem('pokelog_quiz',JSON.stringify(s))}catch(e){}}
 function renderHome(){
-  const box=$('#homeEv');if(!box)return;
-  const imgs=a=>a.map(p=>`<img src="${esc(p)}" alt="">`).join('');
-  const e=orderEvents(DB.events)[0];
-  if(!e){
-    box.className='hov ev lt';box.style.setProperty('--c','rgba(255,255,255,.7)');
-    box.innerHTML='<span class="hvL">還沒有活動</span><span class="hvR"></span>';
-  }else{
-    box.className='hov ev'+(isLight(e.color)?' lt':'');
-    box.style.setProperty('--c',rgba(e.color,isExpired(e)?.5:.7));
-    box.innerHTML=`<span class="hvL">${esc(dateText(e))}</span><span class="hvR">${imgs(evPhotos(e).slice(0,3))}</span>`;
-  }
-  const r=$('#homeRaid'),m=$('#homeMax');
-  r.className='hov';r.style.setProperty('--c','rgba(201,127,152,.78)');
-  r.innerHTML=`<span class="hvL">Raid</span><span class="hvR">${imgs(homeRaidImgs())}</span>`;
-  m.className='hov';m.style.setProperty('--c','rgba(131,132,178,.8)');
-  m.innerHTML=`<span class="hvL">Max</span><span class="hvR">${imgs(homeMaxImgs())}</span>`;
+  const box=$('#homeQuiz');if(!box)return;
+  if(!QZ.list){box.innerHTML='';quizLoad();placeHome();return}
+  const n=QZ.list.length,idx=monIndex(n),q=QZ.list[idx],st=quizState(idx),L='ABCD';
+  const opts=q.o.map((t,i)=>{const k=L[i],cls=st.done&&k===q.a?'ok':(st.wrong.includes(k)?'no':'');
+    return `<button class="qOpt ${cls}" data-k="${k}" ${st.done||st.wrong.includes(k)?'disabled':''}><b>${k}</b><span>${esc(t)}</span></button>`}).join('');
+  const msg=st.done?'<div class="qMsg ok">答對了！</div>':(st.wrong.length?'<div class="qMsg no">答錯了，再試試看</div>':'');
+  box.innerHTML=`<div class="qTag">今日一題</div><div class="qQ">${esc(q.q)}</div>${opts}${msg}${st.done?`<div class="qExp">${esc(q.e)}</div>`:''}`;
+  box.querySelectorAll('.qOpt').forEach(b=>b.addEventListener('click',()=>{
+    const k=b.dataset.k,s=quizState(idx);if(s.done||s.wrong.includes(k))return;
+    if(k===q.a)s.done=true;else s.wrong.push(k);
+    quizSave(s);renderHome();
+  }));
   placeHome();
 }
 // 每天隨機一隻（每輪 n 天各出現一次，連續兩天不會重複）
@@ -838,13 +847,12 @@ function monIndex(n){
 }
 // 版面：寶可夢對齊「Po」，活動框對齊「keLog」，兩者之間留一點空隙；垂直放在草地偏上的位置
 function placeHome(){
-  const t=$('#ttl'),h=$('#home'),hh=$('#home h1');
+  const t=$('#ttl'),h=$('#home'),hh=$('#home h1'),qb=$('#homeQuiz');
   if(!t||current!=='home')return;
   const W=h.clientWidth||window.innerWidth,H=h.clientHeight||window.innerHeight;
   const desk=W>=900&&W>H;
-  const put=(el,cx,cy,w,hgt)=>{el.style.setProperty('--ph',Math.floor(Math.min(hgt*.62,(w-44-78-6-4)/3))+'px');el.style.width=Math.round(w)+'px';el.style.height=Math.round(hgt)+'px';el.style.left=Math.round(cx)+'px';el.style.top=Math.round(cy)+'px'};
   const fit=(tw,cy)=>{hh.style.fontSize='100px';const w0=t.getBoundingClientRect().width||1;hh.style.fontSize=Math.min(100*tw/w0,120)+'px';hh.style.top=Math.round(cy)+'px';hh.style.transform='translateY(-50%)'};
-  const ov=[$('#homeEv'),$('#homeRaid'),$('#homeMax')];
+  const card=(cx,top,w,bottom)=>{qb.style.width=Math.round(w)+'px';qb.style.left=Math.round(cx)+'px';qb.style.top=Math.round(top)+'px';qb.style.maxHeight=Math.max(120,Math.round(bottom-top))+'px'};
   if(!desk){
     // 手機：背景圖 1179x2556，cover 置中；座標是照使用者標記的位置換算到圖上
     const IW=1179,IH=2556,sc=Math.max(W/IW,H/IH),ox=(W-IW*sc)/2,oy=(H-IH*sc)/2;
@@ -852,15 +860,13 @@ function placeHome(){
     document.body.style.setProperty('--bx',Math.round(X(927))+'px');
     document.body.style.setProperty('--by',Math.round(Y(578))+'px');
     fit(790*sc*.95,Y(835));
-    [[1232],[1554],[1875]].forEach((a,i)=>put(ov[i],X(600),Y(a[0]),840*sc,220*sc));
+    card(X(600),Y(1090),Math.min(930*sc,W-24),Y(2060));
   }else{
-    // 電腦：依手機版的排法放在畫面中央
     const tw=Math.min(W*.34,520),cy=H*.27;
     document.body.style.setProperty('--bx',Math.round(W/2+tw/2+60)+'px');
     document.body.style.setProperty('--by',Math.round(cy-90)+'px');
     fit(tw,cy);
-    const oh=Math.min(H*.13,150),ow=Math.min(Math.max(oh/.385,340),W*.4);
-    [.5,.65,.8].forEach((f,i)=>put(ov[i],W/2,H*f,ow,Math.min(ow*.36,H*.13)));
+    card(W/2,H*.44,Math.min(560,W*.5),H*.95);
   }
 }
 function renderMon(){
@@ -870,9 +876,6 @@ function renderMon(){
   m.classList.add('on');
   if(img.getAttribute('src')!==src){img.onload=placeHome;img.src=src}
 }
-$('#homeEv').addEventListener('click',()=>go('events'));
-$('#homeRaid').addEventListener('click',()=>{UI.bossMode='team';UI.bStars=[];UI.bKinds=[];go('boss')});
-$('#homeMax').addEventListener('click',()=>{UI.bossMode='max';UI.bStars=[];UI.bKinds=[];go('boss')});
 window.addEventListener('resize',placeHome);
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(placeHome);
 
@@ -1264,7 +1267,6 @@ async function goSync(force){
   return GO.busy;
 }
 function goRefresh(){
-  if(current==='home'){renderHome();return}
   const p=PAGES.find(x=>x.id===current);
   if(!p)return;
   if(p.id==='boss'){const l=$('#page .list');const st=l?l.scrollTop:0;renderBoss($('#page'),p,true);const l2=$('#page .list');if(l2)l2.scrollTop=st}
@@ -1669,7 +1671,7 @@ $('#importFile').addEventListener('change',e=>{
 /* ================= 啟動 ================= */
 applyBall();
 go('home');
-initDB().then(()=>{if(current!=='home'){const p=PAGES.find(x=>x.id===current);p.render($('#page'),p)}else{renderHome();homeKick()}});
+initDB().then(()=>{if(current!=='home'){const p=PAGES.find(x=>x.id===current);p.render($('#page'),p)}else renderHome()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){if(ballDay!==todayStr())applyBall();if(current==='home')renderHome()}});
 })();
 </script>
