@@ -273,6 +273,32 @@ body:not([data-page="home"]) #page{display:flex}
 .btns{display:flex;gap:10px;margin-top:8px}
 .btns .btn{flex:1}
 .note{font-size:13px;color:#6b7186;line-height:1.6;margin:0 0 12px}
+
+/* ---------- 電腦版：子頁面分欄 ---------- */
+@media (min-width:900px) and (orientation:landscape){
+  body:not([data-page="home"]) #page{display:grid;column-gap:24px;padding-left:90px;padding-right:24px;grid-template-rows:auto auto minmax(0,1fr);grid-template-columns:1fr 420px minmax(0,680px) 1fr;grid-template-areas:". head head ." ". chips sbar ." ". chips list .";padding-bottom:12px}
+  body:not([data-page="home"]) #page .head{grid-area:head;padding:0}
+  body:not([data-page="home"]) #page .addBtn.rk{left:auto;right:290px}
+  body:not([data-page="home"]) #page .modeBox.rk{left:auto;right:0;width:260px}
+  body:not([data-page="home"]) #page .chips{grid-area:chips;align-self:start;padding:20px 0 10px}
+  body:not([data-page="home"]) #page .sbar{grid-area:sbar;padding:20px 0 10px}
+  body:not([data-page="home"]) #page .list{grid-area:list;padding:6px 6px 24px 0;min-height:0}
+  /* Boss：列表較寬，一列放多張卡片 */
+  body[data-page="boss"] #page{grid-template-columns:1fr 420px minmax(0,1040px) 1fr}
+  body[data-page="boss"] #page .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;align-content:start;align-items:start;padding-right:10px}
+  body[data-page="boss"] #page .list .bHd,body[data-page="boss"] #page .list .syncMsg,body[data-page="boss"] #page .list .empty{grid-column:1/-1}
+  body[data-page="boss"] #page .list .bHd{padding-top:10px}
+  body[data-page="boss"] #page .list .bCard{margin-bottom:0}
+  /* 活動：月曆在左（固定），列表在右 */
+  body[data-page="events"] #page{grid-template-rows:auto minmax(0,1fr);grid-template-columns:1fr 600px minmax(0,560px) 1fr;grid-template-areas:". head head ." ". cal cards ."}
+  body[data-page="events"] #page .evTop{grid-area:cal;align-self:start;padding:20px 0 0}
+  body[data-page="events"] #page .evCards{grid-area:cards;padding-top:20px}
+  /* 屬性表：置中、寬度縮小 */
+  body[data-page="types"] #page{grid-template-rows:auto auto minmax(0,1fr) auto;grid-template-columns:1fr minmax(0,860px) 1fr;grid-template-areas:". head ." ". th ." ". list ." ". mon .";column-gap:0}
+  body[data-page="types"] #page .thwrap{grid-area:th;padding:20px 6px 0 0}
+  body[data-page="types"] #page .tlistbox{grid-area:list;padding:0 6px 24px 0}
+  body[data-page="types"] #page .monBar{grid-area:mon;margin:6px 0 12px}
+}
 </style>
 </head>
 <body data-page="home">
