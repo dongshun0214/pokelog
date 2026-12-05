@@ -1,6 +1,6 @@
 {
  "source": "https://www.snacknap.com/max-battles",
- "updated": "2026-12-05T02:10:36+00:00",
+ "updated": "2026-12-05T11:22:53+00:00",
  "items": [
   {
    "tier": 1,
@@ -148,15 +148,9 @@
   },
   {
    "tier": 1,
-   "name": "D-Max Squirtle",
-   "cp_min": 497,
-   "cp_max": 540
-  },
-  {
-   "tier": 1,
-   "name": "D-Max Charmander",
-   "cp_min": 516,
-   "cp_max": 560
+   "name": "D-Max Krabby",
+   "cp_min": 835,
+   "cp_max": 892
   },
   {
    "tier": 1,
@@ -184,21 +178,15 @@
   },
   {
    "tier": 1,
-   "name": "D-Max Krabby",
-   "cp_min": 835,
-   "cp_max": 892
-  },
-  {
-   "tier": 1,
    "name": "D-Max Caterpie",
    "cp_min": 219,
    "cp_max": 249
   },
   {
    "tier": 1,
-   "name": "D-Max Bulbasaur",
-   "cp_min": 590,
-   "cp_max": 637
+   "name": "D-Max Squirtle",
+   "cp_min": 497,
+   "cp_max": 540
   },
   {
    "tier": 1,
@@ -207,16 +195,16 @@
    "cp_max": 702
   },
   {
-   "tier": 2,
-   "name": "D-Max Machop",
-   "cp_min": 678,
-   "cp_max": 730
+   "tier": 1,
+   "name": "D-Max Charmander",
+   "cp_min": 516,
+   "cp_max": 560
   },
   {
-   "tier": 2,
-   "name": "D-Max Wailmer",
-   "cp_min": 779,
-   "cp_max": 838
+   "tier": 1,
+   "name": "D-Max Bulbasaur",
+   "cp_min": 590,
+   "cp_max": 637
   },
   {
    "tier": 2,
@@ -226,15 +214,9 @@
   },
   {
    "tier": 2,
-   "name": "D-Max Espurr",
-   "cp_min": 669,
-   "cp_max": 719
-  },
-  {
-   "tier": 2,
-   "name": "D-Max Shuckle",
-   "cp_min": 189,
-   "cp_max": 231
+   "name": "D-Max Machop",
+   "cp_min": 678,
+   "cp_max": 730
   },
   {
    "tier": 2,
@@ -244,15 +226,33 @@
   },
   {
    "tier": 2,
-   "name": "D-Max Darumaka",
-   "cp_min": 768,
-   "cp_max": 823
+   "name": "D-Max Espurr",
+   "cp_min": 669,
+   "cp_max": 719
   },
   {
    "tier": 2,
    "name": "D-Max Eevee",
    "cp_min": 565,
    "cp_max": 612
+  },
+  {
+   "tier": 2,
+   "name": "D-Max Shuckle",
+   "cp_min": 189,
+   "cp_max": 231
+  },
+  {
+   "tier": 2,
+   "name": "D-Max Wailmer",
+   "cp_min": 779,
+   "cp_max": 838
+  },
+  {
+   "tier": 2,
+   "name": "D-Max Darumaka",
+   "cp_min": 768,
+   "cp_max": 823
   },
   {
    "tier": 3,
@@ -262,9 +262,33 @@
   },
   {
    "tier": 3,
+   "name": "D-Max Passimian",
+   "cp_min": 1654,
+   "cp_max": 1733
+  },
+  {
+   "tier": 3,
    "name": "D-Max Hitmontop",
    "cp_min": 1166,
    "cp_max": 1232
+  },
+  {
+   "tier": 3,
+   "name": "D-Max Chansey",
+   "cp_min": 654,
+   "cp_max": 717
+  },
+  {
+   "tier": 3,
+   "name": "D-Max Cryogonal",
+   "cp_min": 1524,
+   "cp_max": 1598
+  },
+  {
+   "tier": 3,
+   "name": "D-Max Drampa",
+   "cp_min": 1588,
+   "cp_max": 1665
   },
   {
    "tier": 3,
@@ -280,15 +304,21 @@
   },
   {
    "tier": 3,
-   "name": "D-Max Hitmonchan",
-   "cp_min": 1263,
-   "cp_max": 1332
+   "name": "D-Max Hitmonlee",
+   "cp_min": 1399,
+   "cp_max": 1472
   },
   {
    "tier": 3,
    "name": "D-Max Beldum",
    "cp_min": 513,
    "cp_max": 558
+  },
+  {
+   "tier": 3,
+   "name": "D-Max Hitmonchan",
+   "cp_min": 1263,
+   "cp_max": 1332
   },
   {
    "tier": 3,
@@ -303,46 +333,10 @@
    "cp_max": 1347
   },
   {
-   "tier": 3,
-   "name": "D-Max Drampa",
-   "cp_min": 1588,
-   "cp_max": 1665
-  },
-  {
-   "tier": 3,
-   "name": "D-Max Cryogonal",
-   "cp_min": 1524,
-   "cp_max": 1598
-  },
-  {
-   "tier": 3,
-   "name": "D-Max Hitmonlee",
-   "cp_min": 1399,
-   "cp_max": 1472
-  },
-  {
-   "tier": 3,
-   "name": "D-Max Passimian",
-   "cp_min": 1654,
-   "cp_max": 1733
-  },
-  {
-   "tier": 3,
-   "name": "D-Max Chansey",
-   "cp_min": 654,
-   "cp_max": 717
-  },
-  {
    "tier": 5,
    "name": "D-Max Moltres",
    "cp_min": 1896,
    "cp_max": 1980
-  },
-  {
-   "tier": 7,
-   "name": "G-Max Inteleon",
-   "cp_min": 1614,
-   "cp_max": 1693
   }
  ]
 }
