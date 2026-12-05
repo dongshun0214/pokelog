@@ -459,7 +459,7 @@ const PAGES=[
  {id:'types',label:'屬性表',title:'屬性表',render:renderTypes}
 ];
 let current='home';
-const UI={mode:'team',filter:null,q:'',evView:'follow',bossMode:'team',bStars:[],bKinds:[],bq:''};
+const UI={mode:'team',filter:[],q:'',evView:'follow',bossMode:'team',bStars:[],bKinds:[],bq:''};
 
 function go(id){
   current=id;
@@ -467,7 +467,7 @@ function go(id){
   closeMenu();applyBall();
   if(id==='home'){$('#page').innerHTML='';renderHome();return}
   const p=PAGES.find(x=>x.id===id);
-  if(id==='rank'){UI.filter=null;UI.q=''}
+  if(id==='rank'){UI.filter=[];UI.q=''}
   if(id==='boss')UI.bq=''
   if(id==='types'){UI.tf=[];UI.tmon=null}
   p.render($('#page'),p);
@@ -724,7 +724,7 @@ function modeSelect(){
 }
 function teamBody(){
   let list=DB.team.slice();
-  if(UI.filter)list=list.filter(x=>x.t1===UI.filter);
+  if(UI.filter.length)list=list.filter(x=>UI.filter.includes(x.t1));
   list.sort((a,b)=>num(b.dps)-num(a.dps));
   // 排名只看屬性篩選，搜尋只是把不符合的藏起來，名次不變
   const ranked=list.map((x,i)=>({x,i})).filter(o=>!UI.q||fuzzy(o.x.name,UI.q));
@@ -764,7 +764,7 @@ function ownHalf(x,label){
   return `<div class="half" style="--c:${c}" data-act="own" data-id="${x.id}"><span class="plus">${PLUS(30,'#fff')}</span></div>`;
 }
 function maxBody(){
-  const f=x=>!UI.filter||x.t1===UI.filter;
+  const f=x=>!UI.filter.length||UI.filter.includes(x.t1);
   const atk=DB.max.filter(x=>x.kind!=='tank'&&f(x)).sort((a,b)=>num(b.value)-num(a.value));
   const tank=DB.max.filter(x=>x.kind==='tank'&&f(x)).sort((a,b)=>num(b.value)-num(a.value));
   const n=Math.max(atk.length,tank.length);
@@ -776,7 +776,7 @@ function maxBody(){
     if(!A&&!T)continue;
     shown++;
     rows+=`<div class="row max">
-      <div class="cell rank" style="--c:${UI.filter?tcolor(UI.filter):'rgba(70,80,120,.78)'}">${i+1}</div>
+      <div class="cell rank" style="--c:${UI.filter.length===1?tcolor(UI.filter[0]):'rgba(70,80,120,.78)'}">${i+1}</div>
       ${maxCell(A,'atk')}
       ${maxCell(T,'tank')}
       <div class="ownMax">${ownHalf(A,'打手')}${ownHalf(T,'坦克')}</div>
@@ -788,9 +788,9 @@ function maxBody(){
 function renderRank(root,p){
   p=p||PAGES[0];
   const head=`<div class="head"><h2>${esc(p.title)}</h2><button class="addBtn rk" data-act="add" aria-label="新增寶可夢"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>${modeSelect()}</div>`;
-  const chips=TYPES.map(t=>`<button class="chip${UI.filter===t.k?' sel':''}" style="background:${t.c}" data-act="chip" data-k="${t.k}">${typeIcon(t.k)}<span>${t.n}</span></button>`).join('');
+  const chips=TYPES.map(t=>`<button class="chip${UI.filter.includes(t.k)?' sel':''}" style="background:${t.c}" data-act="chip" data-k="${t.k}">${typeIcon(t.k)}<span>${t.n}</span></button>`).join('');
   const body=UI.mode==='team'?teamBody():maxBody();
-  root.innerHTML=head+`<div class="chips${UI.filter?' filtering':''}">${chips}</div>
+  root.innerHTML=head+`<div class="chips${UI.filter.length?' filtering':''}">${chips}</div>
     <div class="sbar"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="#8d93a8" stroke-width="2.2"/><path d="M15.2 15.2L20 20" stroke="#8d93a8" stroke-width="2.2" stroke-linecap="round"/></svg><input id="qIn" type="search" placeholder="搜尋寶可夢名字" value="${esc(UI.q)}" autocomplete="off" autocapitalize="off" enterkeyhint="search"></div>
     <div class="list">${body}</div>`;
 }
@@ -1026,7 +1026,7 @@ function openEvent(id){
 $('#page').addEventListener('click',e=>{
   const t=e.target.closest('[data-act]');if(!t)return;
   const a=t.dataset.act;
-  if(a==='chip'){UI.filter=UI.filter===t.dataset.k?null:t.dataset.k;const st=$('#page .list').scrollTop;renderRank($('#page'));$('#page .list').scrollTop=st}
+  if(a==='chip'){UI.filter=UI.filter.includes(t.dataset.k)?UI.filter.filter(x=>x!==t.dataset.k):UI.filter.concat(t.dataset.k);const st=$('#page .list').scrollTop;renderRank($('#page'));$('#page .list').scrollTop=st}
   else if(a==='add')openEdit(null);
   else if(a==='edit')openEdit(t.dataset.id);
   else if(a==='own')openOwn(t.dataset.id);
@@ -1056,7 +1056,7 @@ $('#page').addEventListener('change',e=>{
   }
   if(e.target.id==='evSel'){UI.evView=e.target.value;renderCalendar($('#page'))}
   if(e.target.id==='bossSel'){UI.bossMode=e.target.value;UI.bStars=[];UI.bKinds=[];renderBoss($('#page'),null,true);goSync(false)}
-  if(e.target.id==='modeSel'){UI.mode=e.target.value;UI.filter=null;renderRank($('#page'))}
+  if(e.target.id==='modeSel'){UI.mode=e.target.value;UI.filter=[];renderRank($('#page'))}
 });
 
 /* ---- 新增 / 編輯 ---- */
@@ -1486,7 +1486,7 @@ function maxBosses(soon){
     if(!hit||seen[hit.id+kind])return;seen[hit.id+kind]=1;
     const info=MAXT[hit.id];
     if(!info&&!MAXT['p'+hit.id]){MAXT['p'+hit.id]=1;pkInfo(hit.id).then(i=>{MAXT[hit.id]=i;if(current==='boss')goRefresh()}).catch(()=>{})}
-    out.push({name:kind+' '+hit.en,tier:kind==='Dynamax'?'Dynamax Battle':'Gigantamax Battle',max:true,shiny:false,types:info?info.types:[],image:info?info.photo:'',cpMin:null,cpMax:null,bMin:null,bMax:null,weather:[],when:soon?e.start.slice(5).replace('-','/')+(e.sTime?' '+e.sTime:''):'',_s:e.start+' '+(e.sTime||'')});
+    out.push({name:kind+' '+hit.en,fromTitle:true,star:kind==='Dynamax'?0:6,tier:kind==='Dynamax'?'Dynamax Battle':'Gigantamax Battle',max:true,shiny:false,types:info?info.types:[],image:info?info.photo:'',cpMin:null,cpMax:null,bMin:null,bMax:null,weather:[],when:soon?e.start.slice(5).replace('-','/')+(e.sTime?' '+e.sTime:''):'',_s:e.start+' '+(e.sTime||'')});
   });
   return soon?out.sort(soonCmp):out;
 }
@@ -1537,8 +1537,10 @@ function maxActiveAll(){
   const mkey=b=>nk(String(b.name).replace(/^(gigantamax|dynamax|eternamax)\s+/i,''))+(isGmax(b)?'g':'d');
   const seen={},mxAll=[];
   // 標題轉來的卡片沒有括弧形態，所以只要資料來源有任何同名形態（例如 Toxtricity (Amped)）就算重複
-  const dup=(b,k)=>seen[k]||(!b.star&&Object.keys(seen).some(x=>x.slice(-1)===k.slice(-1)&&x.indexOf(k.slice(0,-1))===0));
+  const dup=(b,k)=>seen[k]||(b.fromTitle&&Object.keys(seen).some(x=>x.slice(-1)===k.slice(-1)&&x.indexOf(k.slice(0,-1))===0));
   GO.raids.filter(b=>b.max).concat(GO.pgaMax?GO.pgaMax.map(fillMax).sort((x,y)=>(y.star||0)-(x.star||0)):[],maxBosses(false)).forEach(b=>{const k=mkey(b);if(dup(b,k))return;seen[k]=1;mxAll.push(b)});
+  mxAll.forEach((b,i)=>b._i=i);
+  mxAll.sort((a,b)=>((b.star||0)-(a.star||0))||(a._i-b._i));
   return {all:mxAll,dup,mkey};
 }
 function bossListHtml(){
