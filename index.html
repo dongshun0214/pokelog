@@ -1186,7 +1186,8 @@ function snackMax(j){
   const out=[],num=v=>{v=+v;return isFinite(v)&&v>0?v:null};
   ((j&&j.items)||[]).forEach(x=>{
     if(!x||!x.name)return;
-    const star=+x.tier||0;
+    let star=+x.tier||0;
+    if(star>6)star=6; // Snack Nap 的超極巨是 7，統一歸六星
     let nm=String(x.name).trim();
     // Snack Nap 的名字長這樣：D-Max Moltres / G-Max Duraludon / D-Max Toxtricity (Amped)
     let g=star>=6;
@@ -1208,7 +1209,7 @@ function pgaMax(j){
     if(!x||typeof x!=='object')return;
     const nm=(x.names&&(x.names.English||x.names.en))||(typeof x.name==='string'?x.name:(x.name&&x.name.English))||x.id;if(!nm)return;
     const zh=x.names&&(x.names.ChineseTraditional||x.names['Chinese Traditional']||x.names.zh_TW||x.names.zhHant||'');
-    star=star||+(String(x.tier||x.level||'').match(/\d+/)||[0])[0];
+    star=star||+(String(x.tier||x.level||'').match(/\d+/)||[0])[0];if(star>6)star=6;
     const ty=[x.primaryType,x.secondaryType].concat(Array.isArray(x.types)?x.types:[]).filter(Boolean).map(tn).filter((t,i,a)=>TMAP[t]&&a.indexOf(t)===i);
     const im=(x.assets&&(x.assets.image||x.assets.shinyImage))||x.image||x.img||x.imageUrl||'';
     const cr=Array.isArray(x.cpRange)?x.cpRange:(x.combatPower&&x.combatPower.normal?[x.combatPower.normal.min,x.combatPower.normal.max]:(x.cp&&x.cp.min!==undefined?[x.cp.min,x.cp.max]:[])),cb=Array.isArray(x.cpRangeBoost)?x.cpRangeBoost:[];
