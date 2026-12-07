@@ -731,7 +731,7 @@ function teamBody(){
   const rows=ranked.map(({x,i})=>{
     const c=tcolor(x.t1);
     const own=x.owned
-      ?`<div class="cell own" style="--c:${c}" data-act="own" data-id="${x.id}">${CHECK}<div class="st"><div>HP ${esc(x.hp)}</div><div>Att ${esc(x.atk)}</div><div>Def ${esc(x.def)}</div></div></div>`
+      ?`<div class="cell own" style="--c:${c}" data-act="own" data-id="${x.id}">${CHECK}<div class="st"><div>Att ${esc(x.atk)}</div><div>Def ${esc(x.def)}</div><div>HP ${esc(x.hp)}</div></div></div>`
       :`<div class="cell own" style="--c:${c}" data-act="own" data-id="${x.id}"><span class="plus">${PLUS(36,'#fff')}</span></div>`;
     return `<div class="row">
       <div class="cell rank" style="--c:${c}">${i+1}</div>
@@ -760,7 +760,7 @@ function maxCell(x,kind){
 function ownHalf(x,label){
   if(!x)return '<div class="half blank"></div>';
   const c=tcolor(x.t1);
-  if(x.owned)return `<div class="half" style="--c:${c}" data-act="own" data-id="${x.id}"><div class="ln">${CHECK}<span>${label}</span></div><div>${esc(x.hp)} / ${esc(x.atk)} / ${esc(x.def)}</div></div>`;
+  if(x.owned)return `<div class="half" style="--c:${c}" data-act="own" data-id="${x.id}"><div class="ln">${CHECK}<span>${label}</span></div><div>${esc(x.atk)} / ${esc(x.def)} / ${esc(x.hp)}</div></div>`;
   return `<div class="half" style="--c:${c}" data-act="own" data-id="${x.id}"><span class="plus">${PLUS(30,'#fff')}</span></div>`;
 }
 function maxBody(){
@@ -1110,9 +1110,9 @@ function openEdit(id){
     ${specific}
     <label class="chk"><input type="checkbox" id="fOwned"${d.owned?' checked':''}> 我有這隻</label>
     <div class="f3">
-      <label class="f"><span>HP</span><input id="fHp" type="number" inputmode="numeric" value="${esc(d.hp)}"></label>
       <label class="f"><span>攻擊</span><input id="fAtk" type="number" inputmode="numeric" value="${esc(d.atk)}"></label>
       <label class="f"><span>防禦</span><input id="fDef" type="number" inputmode="numeric" value="${esc(d.def)}"></label>
+      <label class="f"><span>HP</span><input id="fHp" type="number" inputmode="numeric" value="${esc(d.hp)}"></label>
     </div>
     <div class="btns">${old?'<button class="btn del" id="delBtn">刪除</button>':''}<button class="btn" id="cancelBtn">取消</button><button class="btn main" id="saveBtn">儲存</button></div>`);
   const q=x=>s.querySelector(x);
@@ -1163,9 +1163,9 @@ function openOwn(id){
   const s=openSheet(`
     <h3>${(esc(p.name)||'這隻寶可夢')+role}</h3>
     <div class="f3">
-      <label class="f"><span>HP</span><input id="oHp" type="number" inputmode="numeric" value="${esc(p.hp)}"></label>
       <label class="f"><span>攻擊</span><input id="oAtk" type="number" inputmode="numeric" value="${esc(p.atk)}"></label>
       <label class="f"><span>防禦</span><input id="oDef" type="number" inputmode="numeric" value="${esc(p.def)}"></label>
+      <label class="f"><span>HP</span><input id="oHp" type="number" inputmode="numeric" value="${esc(p.hp)}"></label>
     </div>
     <div class="btns">${p.owned?'<button class="btn del" id="noBtn">我沒有</button>':''}<button class="btn" id="cBtn">取消</button><button class="btn main" id="okBtn">我有這隻</button></div>`);
   const q=x=>s.querySelector(x);
