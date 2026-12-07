@@ -49,6 +49,8 @@ body[data-page="home"] #home{display:block}
 }
 
 #home h1 span{display:inline-block}
+
+.rkUpd{text-align:center;padding:16px 0 8px;font-size:13px;color:#6b7390;text-decoration:underline;cursor:pointer}
 #homeQuiz{position:absolute;transform:translateX(-50%);pointer-events:auto;display:flex;flex-direction:column;gap:8px;padding:14px 14px 12px;border-radius:22px;background:rgba(255,255,255,.74);box-shadow:0 4px 18px rgba(90,70,120,.18);color:#4a3f5c;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 #homeQuiz:empty{display:none}
 #homeQuiz .qTag{font-size:11px;font-weight:800;letter-spacing:1px;color:#8a77a8}
@@ -792,7 +794,7 @@ function renderRank(root,p){
   const body=UI.mode==='team'?teamBody():maxBody();
   root.innerHTML=head+`<div class="chips${UI.filter.length?' filtering':''}">${chips}</div>
     <div class="sbar"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="#8d93a8" stroke-width="2.2"/><path d="M15.2 15.2L20 20" stroke="#8d93a8" stroke-width="2.2" stroke-linecap="round"/></svg><input id="qIn" type="search" placeholder="搜尋寶可夢名字" value="${esc(UI.q)}" autocomplete="off" autocapitalize="off" enterkeyhint="search"></div>
-    <div class="list">${body}</div>`;
+    <div class="list">${body}<div class="rkUpd" data-act="rkUpd">點我更新排名</div></div>`;
 }
 
 /* ================= 活動頁（甘特式月曆） ================= */
@@ -1026,6 +1028,7 @@ function openEvent(id){
 $('#page').addEventListener('click',e=>{
   const t=e.target.closest('[data-act]');if(!t)return;
   const a=t.dataset.act;
+  if(a==='rkUpd'){rankUpdate(t);return}
   if(a==='chip'){UI.filter=UI.filter.includes(t.dataset.k)?UI.filter.filter(x=>x!==t.dataset.k):UI.filter.concat(t.dataset.k);const st=$('#page .list').scrollTop;renderRank($('#page'));$('#page .list').scrollTop=st}
   else if(a==='add')openEdit(null);
   else if(a==='edit')openEdit(t.dataset.id);
@@ -1681,6 +1684,38 @@ async function exportData(kind){
   a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();
   setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500);
 }
+function applyRankData(d){
+  const keep=a=>{const m={};a.forEach(x=>{m[x.id]=x});return m};
+  const ot=keep(DB.team),om=keep(DB.max);
+  const mix=(arr,old)=>arr.map(x=>{const o=old[x.id];return o&&o.owned?Object.assign({},x,{owned:true,hp:o.hp,atk:o.atk,def:o.def}):Object.assign({},x,{owned:false,hp:'',atk:'',def:''})});
+  DB={team:mix(d.team,ot),max:mix(Array.isArray(d.max)?d.max:[],om),events:DB.events};
+  save();closeSheet();
+  if(current!=='home'){const p=PAGES.find(x=>x.id===current);p.render($('#page'),p)}
+}
+// 點我更新排名：從 GitHub 的 data/PokeLog-rank*.json 抓排名（不含「我有這隻」）
+async function rankUpdate(el){
+  const txt=el.textContent;el.textContent='更新中…';el.style.pointerEvents='none';
+  try{
+    let urls=[];
+    try{
+      const r=await fetch('https://api.github.com/repos/dongshun0214/pokelog/contents/data?ref=main&t='+Date.now(),{cache:'no-store'});
+      if(r.ok){
+        const names=(await r.json()).filter(f=>/^PokeLog-rank.*\.json$/i.test(f.name));
+        names.sort((a,b)=>(a.name==='PokeLog-rank.json'?1:0)-(b.name==='PokeLog-rank.json'?1:0)||(a.name<b.name?-1:1));
+        if(names.length)urls.push(names[names.length-1].download_url);
+      }
+    }catch(e){}
+    urls.push('data/PokeLog-rank.json?t='+Date.now());
+    let j=null;
+    for(const u of urls){try{const r=await fetch(u,{cache:'no-store'});if(r.ok){j=await r.json();break}}catch(e){}}
+    const d=j&&(j.data||j);
+    if(!d||!Array.isArray(d.team))throw new Error('no data');
+    if(!confirm('找到最新排名（團體戰 '+d.team.length+' 筆、極巨戰 '+(Array.isArray(d.max)?d.max.length:0)+' 筆）。\n更新會取代目前的排名資料；「我有這隻」、活動不受影響。確定更新嗎？'))return;
+    applyRankData(d);
+    alert('排名已更新');
+  }catch(e){alert('抓不到排名檔，請確認 GitHub 的 data 資料夾有 PokeLog-rank 的 json 檔，或稍後再試')}
+  finally{if(el.isConnected){el.textContent=txt;el.style.pointerEvents=''}}
+}
 $('#importFile').addEventListener('change',e=>{
   const f=e.target.files[0];e.target.value='';if(!f)return;
   const fr=new FileReader();
@@ -1691,12 +1726,7 @@ $('#importFile').addEventListener('change',e=>{
       if(!d||!Array.isArray(d.team))throw new Error('format');
       if(j.kind==='rank'){
         if(!confirm('這是排名備份（團體戰 '+d.team.length+' 筆、極巨戰 '+(Array.isArray(d.max)?d.max.length:0)+' 筆）。\n匯入會取代目前的排名資料，活動不受影響；「我有這隻」不會匯入，但這支手機上同一隻原本填的會保留。確定嗎？'))return;
-        const keep=a=>{const m={};a.forEach(x=>{m[x.id]=x});return m};
-        const ot=keep(DB.team),om=keep(DB.max);
-        const mix=(arr,old)=>arr.map(x=>{const o=old[x.id];return o&&o.owned?Object.assign({},x,{owned:true,hp:o.hp,atk:o.atk,def:o.def}):Object.assign({},x,{owned:false,hp:'',atk:'',def:''})});
-        DB={team:mix(d.team,ot),max:mix(Array.isArray(d.max)?d.max:[],om),events:DB.events};
-        save();closeSheet();
-        if(current!=='home'){const p=PAGES.find(x=>x.id===current);p.render($('#page'),p)}
+        applyRankData(d);
         alert('排名匯入完成');return;
       }
       if(!confirm('匯入會取代目前的資料（團體戰 '+d.team.length+' 筆），確定嗎？'))return;
