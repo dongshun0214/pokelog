@@ -794,7 +794,8 @@ function renderRank(root,p){
   const body=UI.mode==='team'?teamBody():maxBody();
   root.innerHTML=head+`<div class="chips${UI.filter.length?' filtering':''}">${chips}</div>
     <div class="sbar"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="#8d93a8" stroke-width="2.2"/><path d="M15.2 15.2L20 20" stroke="#8d93a8" stroke-width="2.2" stroke-linecap="round"/></svg><input id="qIn" type="search" placeholder="搜尋寶可夢名字" value="${esc(UI.q)}" autocomplete="off" autocapitalize="off" enterkeyhint="search"></div>
-    <div class="list">${body}<div class="rkUpd" data-act="rkUpd">點我更新排名</div></div>`;
+    <div class="list">${body}<div class="rkUpd" data-act="rkUpd">${rkText()}</div></div>`;
+  rankDateLoad();
 }
 
 /* ================= 活動頁（甘特式月曆） ================= */
@@ -1684,6 +1685,29 @@ async function exportData(kind){
   a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();
   setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500);
 }
+const RKD={d:'',t:0};
+function rkText(){return '點我更新排名'+(RKD.d?'（最新更新：'+RKD.d+'）':'')}
+function rkPick(list){
+  const names=(Array.isArray(list)?list:[]).filter(f=>/^PokeLog-rank.*\.json$/i.test(f.name));
+  names.sort((a,b)=>(a.name==='PokeLog-rank.json'?1:0)-(b.name==='PokeLog-rank.json'?1:0)||(a.name<b.name?-1:1));
+  return names.length?names[names.length-1]:null;
+}
+// 排名檔在 GitHub 上最後一次更新的日期（取該檔最新一次 commit，台灣時間）
+async function rankDateLoad(){
+  if(Date.now()-RKD.t<6e5)return;RKD.t=Date.now();
+  try{
+    const r=await fetch('https://api.github.com/repos/dongshun0214/pokelog/contents/data?ref=main');
+    if(!r.ok)throw 0;
+    const f=rkPick(await r.json());if(!f)throw 0;
+    const c=await fetch('https://api.github.com/repos/dongshun0214/pokelog/commits?sha=main&per_page=1&path='+encodeURIComponent('data/'+f.name));
+    if(!c.ok)throw 0;
+    const dt=((await c.json())[0]||{}).commit;if(!dt)throw 0;
+    const d=new Date(dt.committer.date),p=n=>String(n).padStart(2,'0');
+    const tz=new Date(d.getTime()+8*36e5);
+    RKD.d=tz.getUTCFullYear()+'/'+p(tz.getUTCMonth()+1)+'/'+p(tz.getUTCDate());
+    const el=document.querySelector('.rkUpd');if(el&&!el.dataset.busy)el.textContent=rkText();
+  }catch(e){RKD.t=Date.now()-5.5e5}
+}
 function applyRankData(d){
   const keep=a=>{const m={};a.forEach(x=>{m[x.id]=x});return m};
   const ot=keep(DB.team),om=keep(DB.max);
@@ -1694,15 +1718,14 @@ function applyRankData(d){
 }
 // 點我更新排名：從 GitHub 的 data/PokeLog-rank*.json 抓排名（不含「我有這隻」）
 async function rankUpdate(el){
-  const txt=el.textContent;el.textContent='更新中…';el.style.pointerEvents='none';
+  el.dataset.busy='1';el.textContent='更新中…';el.style.pointerEvents='none';RKD.t=0;
   try{
     let urls=[];
     try{
       const r=await fetch('https://api.github.com/repos/dongshun0214/pokelog/contents/data?ref=main&t='+Date.now(),{cache:'no-store'});
       if(r.ok){
-        const names=(await r.json()).filter(f=>/^PokeLog-rank.*\.json$/i.test(f.name));
-        names.sort((a,b)=>(a.name==='PokeLog-rank.json'?1:0)-(b.name==='PokeLog-rank.json'?1:0)||(a.name<b.name?-1:1));
-        if(names.length)urls.push(names[names.length-1].download_url);
+        const f=rkPick(await r.json());
+        if(f)urls.push(f.download_url);
       }
     }catch(e){}
     urls.push('data/PokeLog-rank.json?t='+Date.now());
@@ -1714,7 +1737,7 @@ async function rankUpdate(el){
     applyRankData(d);
     alert('排名已更新');
   }catch(e){alert('抓不到排名檔，請確認 GitHub 的 data 資料夾有 PokeLog-rank 的 json 檔，或稍後再試')}
-  finally{if(el.isConnected){el.textContent=txt;el.style.pointerEvents=''}}
+  finally{delete el.dataset.busy;if(el.isConnected){el.textContent=rkText();el.style.pointerEvents=''}rankDateLoad()}
 }
 $('#importFile').addEventListener('change',e=>{
   const f=e.target.files[0];e.target.value='';if(!f)return;
