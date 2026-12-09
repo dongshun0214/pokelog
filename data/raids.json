@@ -1,123 +1,135 @@
 {
  "source": "https://leekduck.com/raid-bosses/",
- "updated": "2026-12-03T00:38:10+00:00",
+ "updated": "2026-12-09T21:55:26+00:00",
  "items": [
   {
-   "name": "Alolan Diglett",
+   "name": "Bagon",
    "tier": "1-Star Raids",
    "canBeShiny": true,
    "types": [
     {
-     "name": "ground",
-     "image": "https://leekduck.com/assets/img/types/ground.png"
-    },
-    {
-     "name": "steel",
-     "image": "https://leekduck.com/assets/img/types/steel.png"
+     "name": "dragon",
+     "image": "https://leekduck.com/assets/img/types/dragon.png"
     }
    ],
    "combatPower": {
     "normal": {
-     "min": 352,
-     "max": 389
+     "min": 612,
+     "max": 660
     },
     "boosted": {
-     "min": 440,
-     "max": 486
+     "min": 765,
+     "max": 826
+    }
+   },
+   "boostedWeather": [
+    {
+     "name": "windy",
+     "image": "https://leekduck.com/assets/img/weather/windy.png"
+    }
+   ],
+   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm371.icon.png"
+  },
+  {
+   "name": "Litten",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "fire",
+     "image": "https://leekduck.com/assets/img/types/fire.png"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 545,
+     "max": 591
+    },
+    "boosted": {
+     "min": 682,
+     "max": 739
     }
    },
    "boostedWeather": [
     {
      "name": "sunny",
      "image": "https://leekduck.com/assets/img/weather/sunny.png"
+    }
+   ],
+   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png"
+  },
+  {
+   "name": "Frigibax",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "dragon",
+     "image": "https://leekduck.com/assets/img/types/dragon.png"
+    },
+    {
+     "name": "ice",
+     "image": "https://leekduck.com/assets/img/types/ice.png"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 662,
+     "max": 712
+    },
+    "boosted": {
+     "min": 827,
+     "max": 891
+    }
+   },
+   "boostedWeather": [
+    {
+     "name": "windy",
+     "image": "https://leekduck.com/assets/img/weather/windy.png"
     },
     {
      "name": "snow",
      "image": "https://leekduck.com/assets/img/weather/snowy.png"
     }
    ],
-   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm50.fALOLA.icon.png"
+   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png"
   },
   {
-   "name": "Frillish",
-   "tier": "1-Star Raids",
+   "name": "Raichu",
+   "tier": "3-Star Raids",
    "canBeShiny": true,
    "types": [
     {
-     "name": "water",
-     "image": "https://leekduck.com/assets/img/types/water.png"
-    },
-    {
-     "name": "ghost",
-     "image": "https://leekduck.com/assets/img/types/ghost.png"
+     "name": "electric",
+     "image": "https://leekduck.com/assets/img/types/electric.png"
     }
    ],
    "combatPower": {
     "normal": {
-     "min": 668,
-     "max": 718
+     "min": 1180,
+     "max": 1247
     },
     "boosted": {
-     "min": 835,
-     "max": 898
+     "min": 1476,
+     "max": 1558
     }
    },
    "boostedWeather": [
     {
      "name": "rainy",
      "image": "https://leekduck.com/assets/img/weather/rainy.png"
-    },
-    {
-     "name": "fog",
-     "image": "https://leekduck.com/assets/img/weather/foggy.png"
     }
    ],
-   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm592.icon.png"
+   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm26.icon.png"
   },
   {
-   "name": "Frillish (Female)",
-   "tier": "1-Star Raids",
+   "name": "Garchomp",
+   "tier": "3-Star Raids",
    "canBeShiny": true,
    "types": [
     {
-     "name": "water",
-     "image": "https://leekduck.com/assets/img/types/water.png"
-    },
-    {
-     "name": "ghost",
-     "image": "https://leekduck.com/assets/img/types/ghost.png"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 668,
-     "max": 718
-    },
-    "boosted": {
-     "min": 835,
-     "max": 898
-    }
-   },
-   "boostedWeather": [
-    {
-     "name": "rainy",
-     "image": "https://leekduck.com/assets/img/weather/rainy.png"
-    },
-    {
-     "name": "fog",
-     "image": "https://leekduck.com/assets/img/weather/foggy.png"
-    }
-   ],
-   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm592.fFEMALE.icon.png"
-  },
-  {
-   "name": "Sandygast",
-   "tier": "1-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "ghost",
-     "image": "https://leekduck.com/assets/img/types/ghost.png"
+     "name": "dragon",
+     "image": "https://leekduck.com/assets/img/types/dragon.png"
     },
     {
      "name": "ground",
@@ -126,53 +138,53 @@
    ],
    "combatPower": {
     "normal": {
-     "min": 655,
-     "max": 705
+     "min": 2174,
+     "max": 2264
     },
     "boosted": {
-     "min": 819,
-     "max": 881
+     "min": 2718,
+     "max": 2830
     }
    },
    "boostedWeather": [
     {
-     "name": "fog",
-     "image": "https://leekduck.com/assets/img/weather/foggy.png"
+     "name": "windy",
+     "image": "https://leekduck.com/assets/img/weather/windy.png"
     },
     {
      "name": "sunny",
      "image": "https://leekduck.com/assets/img/weather/sunny.png"
     }
    ],
-   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm769.icon.png"
+   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm445.icon.png"
   },
   {
-   "name": "Pyukumuku",
+   "name": "Rillaboom",
    "tier": "3-Star Raids",
    "canBeShiny": true,
    "types": [
     {
-     "name": "water",
-     "image": "https://leekduck.com/assets/img/types/water.png"
+     "name": "grass",
+     "image": "https://leekduck.com/assets/img/types/grass.png"
     }
    ],
    "combatPower": {
     "normal": {
-     "min": 729,
-     "max": 784
+     "min": 1817,
+     "max": 1899
     },
     "boosted": {
-     "min": 912,
-     "max": 980
+     "min": 2272,
+     "max": 2374
     }
    },
    "boostedWeather": [
     {
-     "name": "rainy",
-     "image": "https://leekduck.com/assets/img/weather/rainy.png"
+     "name": "sunny",
+     "image": "https://leekduck.com/assets/img/weather/sunny.png"
     }
    ],
-   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm771.icon.png"
+   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm812.icon.png"
   },
   {
    "name": "Regidrago",
