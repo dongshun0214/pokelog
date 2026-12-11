@@ -1438,10 +1438,10 @@ function playersGuess(b){
   return '依實力而定';
 }
 const tpills=ks=>ks.map(k=>`<span class="tp" style="background:${TMAP[k].c}">${TMAP[k].n}</span>`).join('');
-// 坦克：能抵抗這隻 Boss 屬性（招式）的防守屬性；雙屬性 Boss 兩個都抵抗的排前面（×2）
+// 坦克：能抵抗這隻 Boss 屬性（招式）的防守屬性，而且不能被 Boss 任何一個屬性剋（例如火+飛的 Boss 不推鋼：抗飛但怕火）；雙屬性 Boss 兩個都抵抗的排前面（×2）
 function tankTypes(bt){
   if(!bt.length)return [];
-  return TYPES.map(d=>{let m=1;bt.forEach(t=>{if((T_RESIST[d.k]||[]).includes(t))m*=0.625});return [d.k,m]}).filter(x=>x[1]<1).sort((a,c)=>a[1]-c[1]);
+  return TYPES.filter(d=>!bt.some(t=>(T_WEAK[d.k]||[]).includes(t))).map(d=>{let m=1;bt.forEach(t=>{if((T_RESIST[d.k]||[]).includes(t))m*=0.625});return [d.k,m]}).filter(x=>x[1]<1).sort((a,c)=>a[1]-c[1]);
 }
 function bossCard(b,i){
   const col=b.types.length?TMAP[b.types[0]].c:'#6b7390';
