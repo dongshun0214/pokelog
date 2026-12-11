@@ -56,14 +56,31 @@ def parse(html, base=URL):
         m = re.search(r"((?:Shadow |Shiny |Mega |Primal )*)" + re.escape(title) + r"((?: [XY])?(?: \([^)]*\))?)", head)
         pre = m.group(1) if m else ""
         suf = m.group(2) if m else ""
-        shiny = "Shiny" in pre
+        imgs = a.find_all("img")
+        meta = " ".join((i.get("src") or "") + " " + (i.get("data-src") or "") + " " + (i.get("alt") or "") for i in imgs).lower()
+        sec = section_label(a).lower()
+        shiny = "Shiny" in pre or "is_shiny" in meta
+        if "shadow" in meta or "shadow" in sec:
+            pre += "Shadow "
         name = ("Shadow " if "Shadow" in pre else "") + ("Mega " if "Mega" in pre else "") + ("Primal " if "Primal" in pre else "") + title + suf
         tier = tier_of(section_label(a))
         if not tier:
             continue
         types = [w for w in head.lower().split() if w in TYPES]
         cps = [(int(x), int(y)) for x, y in re.findall(r"CP\s*(\d+)\s*-\s*(\d+)", text)]
-        img = a.find("img")
+        sprite = ""
+        for i in imgs:
+            for k in ("src", "data-src", "data-lazy-src"):
+                v = i.get(k) or ""
+                if "sprites" in v:
+                    sprite = v
+                    break
+            if sprite:
+                break
+        if not sprite:
+            dm = re.search(r"/pokedex/pokemon/(\d+)", a.get("href", ""))
+            if dm:
+                sprite = f"https://www.raids.nl/assets/img/sprites-v2/webp/{dm.group(1)}.webp"
         key = (tier, name)
         if key in seen:
             continue
@@ -76,7 +93,7 @@ def parse(html, base=URL):
                 "boosted": {"min": cps[1][0], "max": cps[1][1]} if len(cps) > 1 else {"min": -1, "max": -1},
             },
             "boostedWeather": [],
-            "image": urljoin(base, img.get("src", "")) if img and img.get("src") else "",
+            "image": urljoin(base, sprite) if sprite else "",
         })
     return items
 

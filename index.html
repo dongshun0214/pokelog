@@ -1227,7 +1227,7 @@ function pgaMax(j){
   });
   return out;
 }
-const GO_TTL=3600e3;
+const GO_TTL=600e3;
 function goColor(k){let h=0;for(const c of String(k||'x'))h=(h*31+c.charCodeAt(0))>>>0;return EV_COLORS[h%EV_COLORS.length]}
 const GO_TYPE_ZH={'community-day':'社群日','raid-hour':'團體戰時光','spotlight-hour':'焦點時光','raid-battles':'團體戰','event':'活動','season':'賽季','go-battle-league':'對戰聯盟','pokemon-go-fest':'GO Fest','max-battles':'極巨戰','research':'研究','go-rocket-takeover':'火箭隊','research-day':'研究日','max-monday':'極巨星期一','pokestop-showcase':'補給站','team-go-rocket':'火箭隊'};
 function goNorm(raw){
