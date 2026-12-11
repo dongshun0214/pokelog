@@ -1,11 +1,11 @@
 {
  "source": "https://www.snacknap.com/raids",
- "updated": "2026-12-11T06:21:23+00:00",
+ "updated": "2026-12-11T06:26:47+00:00",
  "items": [
   {
    "name": "Bagon",
    "tier": "1-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [],
    "combatPower": {
     "normal": {
@@ -18,12 +18,12 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/371.webp?v=1796245121"
   },
   {
    "name": "Frigibax",
    "tier": "1-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [],
    "combatPower": {
     "normal": {
@@ -36,12 +36,12 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/996.webp?v=1796245121"
   },
   {
    "name": "Pikachu (Anniversary 2026)",
    "tier": "1-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [],
    "combatPower": {
     "normal": {
@@ -54,7 +54,7 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f3348.webp?v=1796245121"
   },
   {
    "name": "Litten",
@@ -113,7 +113,7 @@
   {
    "name": "Raichu",
    "tier": "3-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [],
    "combatPower": {
     "normal": {
@@ -126,12 +126,12 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/26.webp?v=1796245121"
   },
   {
    "name": "Latias",
    "tier": "5-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [],
    "combatPower": {
     "normal": {
@@ -144,12 +144,12 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/380.webp?v=1796245121"
   },
   {
    "name": "Latios",
    "tier": "5-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [],
    "combatPower": {
     "normal": {
@@ -162,12 +162,12 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/381.webp?v=1796245121"
   },
   {
    "name": "Regidrago",
    "tier": "5-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [],
    "combatPower": {
     "normal": {
@@ -180,12 +180,12 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/895.webp?v=1796245121"
   },
   {
    "name": "Regieleki",
    "tier": "5-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [],
    "combatPower": {
     "normal": {
@@ -198,12 +198,12 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/894.webp?v=1796245121"
   },
   {
    "name": "Terrakion",
    "tier": "5-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [],
    "combatPower": {
     "normal": {
@@ -216,12 +216,12 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/639.webp?v=1796245121"
   },
   {
    "name": "Virizion",
    "tier": "5-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [],
    "combatPower": {
     "normal": {
@@ -234,12 +234,12 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/640.webp?v=1796245121"
   },
   {
    "name": "Cobalion",
    "tier": "5-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [],
    "combatPower": {
     "normal": {
@@ -252,12 +252,12 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/638.webp?v=1796245121"
   },
   {
    "name": "Heatran",
    "tier": "5-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [],
    "combatPower": {
     "normal": {
@@ -270,12 +270,12 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/485.webp?v=1796245121"
   },
   {
    "name": "Mega Gengar",
    "tier": "Mega Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [],
    "combatPower": {
     "normal": {
@@ -288,12 +288,12 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/94_e1.webp?v=1796245121"
   },
   {
-   "name": "Dratini",
+   "name": "Shadow Dratini",
    "tier": "1-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [],
    "combatPower": {
     "normal": {
@@ -306,12 +306,12 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.snacknap.com/assets/img/icon-shadow.png"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/147.webp?v=1796245121"
   },
   {
-   "name": "Cacnea",
+   "name": "Shadow Cacnea",
    "tier": "1-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [],
    "combatPower": {
     "normal": {
@@ -324,12 +324,12 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.snacknap.com/assets/img/icon-shadow.png"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/331.webp?v=1796245121"
   },
   {
-   "name": "Inkay",
+   "name": "Shadow Inkay",
    "tier": "1-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [],
    "combatPower": {
     "normal": {
@@ -342,12 +342,12 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.snacknap.com/assets/img/icon-shadow.png"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/686.webp?v=1796245121"
   },
   {
-   "name": "Lapras",
+   "name": "Shadow Lapras",
    "tier": "3-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [],
    "combatPower": {
     "normal": {
@@ -360,12 +360,12 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.snacknap.com/assets/img/icon-shadow.png"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/131.webp?v=1796245121"
   },
   {
-   "name": "Stantler",
+   "name": "Shadow Stantler",
    "tier": "3-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [],
    "combatPower": {
     "normal": {
@@ -378,12 +378,12 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.snacknap.com/assets/img/icon-shadow.png"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/234.webp?v=1796245121"
   },
   {
-   "name": "Onix",
+   "name": "Shadow Onix",
    "tier": "3-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [],
    "combatPower": {
     "normal": {
@@ -396,12 +396,12 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.snacknap.com/assets/img/icon-shadow.png"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/95.webp?v=1796245121"
   },
   {
-   "name": "Dialga",
+   "name": "Shadow Dialga",
    "tier": "5-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [],
    "combatPower": {
     "normal": {
@@ -414,7 +414,7 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.snacknap.com/assets/img/icon-shadow.png"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/483.webp?v=1796245121"
   }
  ]
 }
