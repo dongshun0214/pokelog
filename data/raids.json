@@ -1,12 +1,19 @@
 {
  "source": "https://www.snacknap.com/raids",
- "updated": "2026-12-11T06:26:47+00:00",
+ "updated": "2026-12-11T06:31:58+00:00",
  "items": [
   {
    "name": "Bagon",
    "tier": "1-Star Raids",
    "canBeShiny": true,
-   "types": [],
+   "types": [
+    {
+     "name": "dark"
+    },
+    {
+     "name": "dragon"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 612,
@@ -24,7 +31,17 @@
    "name": "Frigibax",
    "tier": "1-Star Raids",
    "canBeShiny": true,
-   "types": [],
+   "types": [
+    {
+     "name": "dark"
+    },
+    {
+     "name": "dragon"
+    },
+    {
+     "name": "ice"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 662,
@@ -42,7 +59,14 @@
    "name": "Pikachu (Anniversary 2026)",
    "tier": "1-Star Raids",
    "canBeShiny": true,
-   "types": [],
+   "types": [
+    {
+     "name": "dark"
+    },
+    {
+     "name": "electric"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 493,
@@ -60,7 +84,11 @@
    "name": "Litten",
    "tier": "1-Star Raids",
    "canBeShiny": false,
-   "types": [],
+   "types": [
+    {
+     "name": "fire"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 545,
@@ -78,7 +106,14 @@
    "name": "Garchomp",
    "tier": "3-Star Raids",
    "canBeShiny": false,
-   "types": [],
+   "types": [
+    {
+     "name": "dragon"
+    },
+    {
+     "name": "ground"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 2174,
@@ -96,7 +131,11 @@
    "name": "Rillaboom",
    "tier": "3-Star Raids",
    "canBeShiny": false,
-   "types": [],
+   "types": [
+    {
+     "name": "grass"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 1817,
@@ -114,7 +153,14 @@
    "name": "Raichu",
    "tier": "3-Star Raids",
    "canBeShiny": true,
-   "types": [],
+   "types": [
+    {
+     "name": "dark"
+    },
+    {
+     "name": "electric"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 1180,
@@ -132,7 +178,17 @@
    "name": "Latias",
    "tier": "5-Star Raids",
    "canBeShiny": true,
-   "types": [],
+   "types": [
+    {
+     "name": "dark"
+    },
+    {
+     "name": "dragon"
+    },
+    {
+     "name": "psychic"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 1921,
@@ -150,7 +206,17 @@
    "name": "Latios",
    "tier": "5-Star Raids",
    "canBeShiny": true,
-   "types": [],
+   "types": [
+    {
+     "name": "dark"
+    },
+    {
+     "name": "dragon"
+    },
+    {
+     "name": "psychic"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 2090,
@@ -168,7 +234,14 @@
    "name": "Regidrago",
    "tier": "5-Star Raids",
    "canBeShiny": true,
-   "types": [],
+   "types": [
+    {
+     "name": "dark"
+    },
+    {
+     "name": "dragon"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 1614,
@@ -186,7 +259,14 @@
    "name": "Regieleki",
    "tier": "5-Star Raids",
    "canBeShiny": true,
-   "types": [],
+   "types": [
+    {
+     "name": "dark"
+    },
+    {
+     "name": "electric"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 1524,
@@ -204,7 +284,17 @@
    "name": "Terrakion",
    "tier": "5-Star Raids",
    "canBeShiny": true,
-   "types": [],
+   "types": [
+    {
+     "name": "dark"
+    },
+    {
+     "name": "rock"
+    },
+    {
+     "name": "fighting"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 2026,
@@ -222,7 +312,17 @@
    "name": "Virizion",
    "tier": "5-Star Raids",
    "canBeShiny": true,
-   "types": [],
+   "types": [
+    {
+     "name": "dark"
+    },
+    {
+     "name": "grass"
+    },
+    {
+     "name": "fighting"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 1649,
@@ -240,7 +340,17 @@
    "name": "Cobalion",
    "tier": "5-Star Raids",
    "canBeShiny": true,
-   "types": [],
+   "types": [
+    {
+     "name": "dark"
+    },
+    {
+     "name": "steel"
+    },
+    {
+     "name": "fighting"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 1649,
@@ -258,7 +368,17 @@
    "name": "Heatran",
    "tier": "5-Star Raids",
    "canBeShiny": true,
-   "types": [],
+   "types": [
+    {
+     "name": "dark"
+    },
+    {
+     "name": "fire"
+    },
+    {
+     "name": "steel"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 2058,
@@ -276,7 +396,17 @@
    "name": "Mega Gengar",
    "tier": "Mega Raids",
    "canBeShiny": true,
-   "types": [],
+   "types": [
+    {
+     "name": "dark"
+    },
+    {
+     "name": "ghost"
+    },
+    {
+     "name": "poison"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 1566,
@@ -294,7 +424,14 @@
    "name": "Shadow Dratini",
    "tier": "1-Star Raids",
    "canBeShiny": true,
-   "types": [],
+   "types": [
+    {
+     "name": "dark"
+    },
+    {
+     "name": "dragon"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 495,
@@ -312,7 +449,14 @@
    "name": "Shadow Cacnea",
    "tier": "1-Star Raids",
    "canBeShiny": true,
-   "types": [],
+   "types": [
+    {
+     "name": "dark"
+    },
+    {
+     "name": "grass"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 618,
@@ -330,7 +474,14 @@
    "name": "Shadow Inkay",
    "tier": "1-Star Raids",
    "canBeShiny": true,
-   "types": [],
+   "types": [
+    {
+     "name": "dark"
+    },
+    {
+     "name": "psychic"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 453,
@@ -348,7 +499,17 @@
    "name": "Shadow Lapras",
    "tier": "3-Star Raids",
    "canBeShiny": true,
-   "types": [],
+   "types": [
+    {
+     "name": "dark"
+    },
+    {
+     "name": "water"
+    },
+    {
+     "name": "ice"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 1377,
@@ -366,7 +527,14 @@
    "name": "Shadow Stantler",
    "tier": "3-Star Raids",
    "canBeShiny": true,
-   "types": [],
+   "types": [
+    {
+     "name": "dark"
+    },
+    {
+     "name": "normal"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 1118,
@@ -384,7 +552,17 @@
    "name": "Shadow Onix",
    "tier": "3-Star Raids",
    "canBeShiny": true,
-   "types": [],
+   "types": [
+    {
+     "name": "dark"
+    },
+    {
+     "name": "rock"
+    },
+    {
+     "name": "ground"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 541,
@@ -402,7 +580,17 @@
    "name": "Shadow Dialga",
    "tier": "5-Star Raids",
    "canBeShiny": true,
-   "types": [],
+   "types": [
+    {
+     "name": "dark"
+    },
+    {
+     "name": "steel"
+    },
+    {
+     "name": "dragon"
+    }
+   ],
    "combatPower": {
     "normal": {
      "min": 2145,
