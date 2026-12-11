@@ -70,6 +70,8 @@ def parse(html, base=URL):
         for i in imgs:
             for k in ("alt", "title", "src", "data-src"):
                 v = (i.get(k) or "").lower().rsplit("/", 1)[-1]
+                if "is_shiny" in v or v.startswith("icon-") or "sprites" in (i.get(k) or ""):
+                    continue
                 for w in re.split(r"[^a-z]+", v):
                     if w in TYPES:
                         types.append(w)
