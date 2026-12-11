@@ -1,17 +1,12 @@
 {
- "source": "https://leekduck.com/raid-bosses/",
- "updated": "2026-12-09T21:55:26+00:00",
+ "source": "https://www.snacknap.com/raids",
+ "updated": "2026-12-11T06:21:23+00:00",
  "items": [
   {
    "name": "Bagon",
    "tier": "1-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "dragon",
-     "image": "https://leekduck.com/assets/img/types/dragon.png"
-    }
-   ],
+   "canBeShiny": false,
+   "types": [],
    "combatPower": {
     "normal": {
      "min": 612,
@@ -22,56 +17,14 @@
      "max": 826
     }
    },
-   "boostedWeather": [
-    {
-     "name": "windy",
-     "image": "https://leekduck.com/assets/img/weather/windy.png"
-    }
-   ],
-   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm371.icon.png"
-  },
-  {
-   "name": "Litten",
-   "tier": "1-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "fire",
-     "image": "https://leekduck.com/assets/img/types/fire.png"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 545,
-     "max": 591
-    },
-    "boosted": {
-     "min": 682,
-     "max": 739
-    }
-   },
-   "boostedWeather": [
-    {
-     "name": "sunny",
-     "image": "https://leekduck.com/assets/img/weather/sunny.png"
-    }
-   ],
-   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png"
+   "boostedWeather": [],
+   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
   },
   {
    "name": "Frigibax",
    "tier": "1-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "dragon",
-     "image": "https://leekduck.com/assets/img/types/dragon.png"
-    },
-    {
-     "name": "ice",
-     "image": "https://leekduck.com/assets/img/types/ice.png"
-    }
-   ],
+   "canBeShiny": false,
+   "types": [],
    "combatPower": {
     "normal": {
      "min": 662,
@@ -82,60 +35,50 @@
      "max": 891
     }
    },
-   "boostedWeather": [
-    {
-     "name": "windy",
-     "image": "https://leekduck.com/assets/img/weather/windy.png"
-    },
-    {
-     "name": "snow",
-     "image": "https://leekduck.com/assets/img/weather/snowy.png"
-    }
-   ],
-   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png"
+   "boostedWeather": [],
+   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
   },
   {
-   "name": "Raichu",
-   "tier": "3-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "electric",
-     "image": "https://leekduck.com/assets/img/types/electric.png"
-    }
-   ],
+   "name": "Pikachu (Anniversary 2026)",
+   "tier": "1-Star Raids",
+   "canBeShiny": false,
+   "types": [],
    "combatPower": {
     "normal": {
-     "min": 1180,
-     "max": 1247
+     "min": 493,
+     "max": 536
     },
     "boosted": {
-     "min": 1476,
-     "max": 1558
+     "min": 616,
+     "max": 670
     }
    },
-   "boostedWeather": [
-    {
-     "name": "rainy",
-     "image": "https://leekduck.com/assets/img/weather/rainy.png"
+   "boostedWeather": [],
+   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
+  },
+  {
+   "name": "Litten",
+   "tier": "1-Star Raids",
+   "canBeShiny": false,
+   "types": [],
+   "combatPower": {
+    "normal": {
+     "min": 545,
+     "max": 591
+    },
+    "boosted": {
+     "min": 682,
+     "max": 739
     }
-   ],
-   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm26.icon.png"
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/725.webp?v=1796245121"
   },
   {
    "name": "Garchomp",
    "tier": "3-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "dragon",
-     "image": "https://leekduck.com/assets/img/types/dragon.png"
-    },
-    {
-     "name": "ground",
-     "image": "https://leekduck.com/assets/img/types/ground.png"
-    }
-   ],
+   "canBeShiny": false,
+   "types": [],
    "combatPower": {
     "normal": {
      "min": 2174,
@@ -146,28 +89,14 @@
      "max": 2830
     }
    },
-   "boostedWeather": [
-    {
-     "name": "windy",
-     "image": "https://leekduck.com/assets/img/weather/windy.png"
-    },
-    {
-     "name": "sunny",
-     "image": "https://leekduck.com/assets/img/weather/sunny.png"
-    }
-   ],
-   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm445.icon.png"
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/445.webp?v=1796245121"
   },
   {
    "name": "Rillaboom",
    "tier": "3-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "grass",
-     "image": "https://leekduck.com/assets/img/types/grass.png"
-    }
-   ],
+   "canBeShiny": false,
+   "types": [],
    "combatPower": {
     "normal": {
      "min": 1817,
@@ -178,24 +107,68 @@
      "max": 2374
     }
    },
-   "boostedWeather": [
-    {
-     "name": "sunny",
-     "image": "https://leekduck.com/assets/img/weather/sunny.png"
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/812.webp?v=1796245121"
+  },
+  {
+   "name": "Raichu",
+   "tier": "3-Star Raids",
+   "canBeShiny": false,
+   "types": [],
+   "combatPower": {
+    "normal": {
+     "min": 1180,
+     "max": 1247
+    },
+    "boosted": {
+     "min": 1476,
+     "max": 1558
     }
-   ],
-   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm812.icon.png"
+   },
+   "boostedWeather": [],
+   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
+  },
+  {
+   "name": "Latias",
+   "tier": "5-Star Raids",
+   "canBeShiny": false,
+   "types": [],
+   "combatPower": {
+    "normal": {
+     "min": 1921,
+     "max": 2006
+    },
+    "boosted": {
+     "min": 2402,
+     "max": 2507
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
+  },
+  {
+   "name": "Latios",
+   "tier": "5-Star Raids",
+   "canBeShiny": false,
+   "types": [],
+   "combatPower": {
+    "normal": {
+     "min": 2090,
+     "max": 2178
+    },
+    "boosted": {
+     "min": 2613,
+     "max": 2723
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
   },
   {
    "name": "Regidrago",
    "tier": "5-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "dragon",
-     "image": "https://leekduck.com/assets/img/types/dragon.png"
-    }
-   ],
+   "canBeShiny": false,
+   "types": [],
    "combatPower": {
     "normal": {
      "min": 1614,
@@ -206,60 +179,122 @@
      "max": 2124
     }
    },
-   "boostedWeather": [
-    {
-     "name": "windy",
-     "image": "https://leekduck.com/assets/img/weather/windy.png"
-    }
-   ],
-   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png"
+   "boostedWeather": [],
+   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
   },
   {
-   "name": "Mega Slowbro",
-   "tier": "Mega Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "water",
-     "image": "https://leekduck.com/assets/img/types/water.png"
-    },
-    {
-     "name": "psychic",
-     "image": "https://leekduck.com/assets/img/types/psychic.png"
-    }
-   ],
+   "name": "Regieleki",
+   "tier": "5-Star Raids",
+   "canBeShiny": false,
+   "types": [],
    "combatPower": {
     "normal": {
-     "min": 1382,
-     "max": 1454
+     "min": 1524,
+     "max": 1602
     },
     "boosted": {
-     "min": 1728,
-     "max": 1817
+     "min": 1905,
+     "max": 2002
     }
    },
-   "boostedWeather": [
-    {
-     "name": "rainy",
-     "image": "https://leekduck.com/assets/img/weather/rainy.png"
-    },
-    {
-     "name": "windy",
-     "image": "https://leekduck.com/assets/img/weather/windy.png"
-    }
-   ],
-   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm80.fMEGA.icon.png"
+   "boostedWeather": [],
+   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
   },
   {
-   "name": "Shadow Dratini",
-   "tier": "1-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "dragon",
-     "image": "https://leekduck.com/assets/img/types/dragon.png"
+   "name": "Terrakion",
+   "tier": "5-Star Raids",
+   "canBeShiny": false,
+   "types": [],
+   "combatPower": {
+    "normal": {
+     "min": 2026,
+     "max": 2113
+    },
+    "boosted": {
+     "min": 2533,
+     "max": 2641
     }
-   ],
+   },
+   "boostedWeather": [],
+   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
+  },
+  {
+   "name": "Virizion",
+   "tier": "5-Star Raids",
+   "canBeShiny": false,
+   "types": [],
+   "combatPower": {
+    "normal": {
+     "min": 1649,
+     "max": 1727
+    },
+    "boosted": {
+     "min": 2061,
+     "max": 2159
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
+  },
+  {
+   "name": "Cobalion",
+   "tier": "5-Star Raids",
+   "canBeShiny": false,
+   "types": [],
+   "combatPower": {
+    "normal": {
+     "min": 1649,
+     "max": 1727
+    },
+    "boosted": {
+     "min": 2061,
+     "max": 2159
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
+  },
+  {
+   "name": "Heatran",
+   "tier": "5-Star Raids",
+   "canBeShiny": false,
+   "types": [],
+   "combatPower": {
+    "normal": {
+     "min": 2058,
+     "max": 2145
+    },
+    "boosted": {
+     "min": 2573,
+     "max": 2681
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
+  },
+  {
+   "name": "Mega Gengar",
+   "tier": "Mega Raids",
+   "canBeShiny": false,
+   "types": [],
+   "combatPower": {
+    "normal": {
+     "min": 1566,
+     "max": 1644
+    },
+    "boosted": {
+     "min": 1958,
+     "max": 2055
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.snacknap.com/assets/img/is_shiny-dark.png"
+  },
+  {
+   "name": "Dratini",
+   "tier": "1-Star Raids",
+   "canBeShiny": false,
+   "types": [],
    "combatPower": {
     "normal": {
      "min": 495,
@@ -270,24 +305,14 @@
      "max": 717
     }
    },
-   "boostedWeather": [
-    {
-     "name": "windy",
-     "image": "https://leekduck.com/assets/img/weather/windy.png"
-    }
-   ],
-   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm147.icon.png"
+   "boostedWeather": [],
+   "image": "https://www.snacknap.com/assets/img/icon-shadow.png"
   },
   {
-   "name": "Shadow Cacnea",
+   "name": "Cacnea",
    "tier": "1-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "grass",
-     "image": "https://leekduck.com/assets/img/types/grass.png"
-    }
-   ],
+   "canBeShiny": false,
+   "types": [],
    "combatPower": {
     "normal": {
      "min": 618,
@@ -298,28 +323,14 @@
      "max": 887
     }
    },
-   "boostedWeather": [
-    {
-     "name": "sunny",
-     "image": "https://leekduck.com/assets/img/weather/sunny.png"
-    }
-   ],
-   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm331.icon.png"
+   "boostedWeather": [],
+   "image": "https://www.snacknap.com/assets/img/icon-shadow.png"
   },
   {
-   "name": "Shadow Inkay",
+   "name": "Inkay",
    "tier": "1-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "dark",
-     "image": "https://leekduck.com/assets/img/types/dark.png"
-    },
-    {
-     "name": "psychic",
-     "image": "https://leekduck.com/assets/img/types/psychic.png"
-    }
-   ],
+   "canBeShiny": false,
+   "types": [],
    "combatPower": {
     "normal": {
      "min": 453,
@@ -330,68 +341,14 @@
      "max": 662
     }
    },
-   "boostedWeather": [
-    {
-     "name": "fog",
-     "image": "https://leekduck.com/assets/img/weather/foggy.png"
-    },
-    {
-     "name": "windy",
-     "image": "https://leekduck.com/assets/img/weather/windy.png"
-    }
-   ],
-   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm686.icon.png"
+   "boostedWeather": [],
+   "image": "https://www.snacknap.com/assets/img/icon-shadow.png"
   },
   {
-   "name": "Shadow Onix",
+   "name": "Lapras",
    "tier": "3-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "rock",
-     "image": "https://leekduck.com/assets/img/types/rock.png"
-    },
-    {
-     "name": "ground",
-     "image": "https://leekduck.com/assets/img/types/ground.png"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 541,
-     "max": 629
-    },
-    "boosted": {
-     "min": 677,
-     "max": 787
-    }
-   },
-   "boostedWeather": [
-    {
-     "name": "partly cloudy",
-     "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
-    },
-    {
-     "name": "sunny",
-     "image": "https://leekduck.com/assets/img/weather/sunny.png"
-    }
-   ],
-   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm95.icon.png"
-  },
-  {
-   "name": "Shadow Lapras",
-   "tier": "3-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "water",
-     "image": "https://leekduck.com/assets/img/types/water.png"
-    },
-    {
-     "name": "ice",
-     "image": "https://leekduck.com/assets/img/types/ice.png"
-    }
-   ],
+   "canBeShiny": false,
+   "types": [],
    "combatPower": {
     "normal": {
      "min": 1377,
@@ -402,28 +359,14 @@
      "max": 1886
     }
    },
-   "boostedWeather": [
-    {
-     "name": "rainy",
-     "image": "https://leekduck.com/assets/img/weather/rainy.png"
-    },
-    {
-     "name": "snow",
-     "image": "https://leekduck.com/assets/img/weather/snowy.png"
-    }
-   ],
-   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm131.icon.png"
+   "boostedWeather": [],
+   "image": "https://www.snacknap.com/assets/img/icon-shadow.png"
   },
   {
-   "name": "Shadow Stantler",
+   "name": "Stantler",
    "tier": "3-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "normal",
-     "image": "https://leekduck.com/assets/img/types/normal.png"
-    }
-   ],
+   "canBeShiny": false,
+   "types": [],
    "combatPower": {
     "normal": {
      "min": 1118,
@@ -434,28 +377,32 @@
      "max": 1546
     }
    },
-   "boostedWeather": [
-    {
-     "name": "partly cloudy",
-     "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
-    }
-   ],
-   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm234.icon.png"
+   "boostedWeather": [],
+   "image": "https://www.snacknap.com/assets/img/icon-shadow.png"
   },
   {
-   "name": "Shadow Dialga",
-   "tier": "5-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "steel",
-     "image": "https://leekduck.com/assets/img/types/steel.png"
+   "name": "Onix",
+   "tier": "3-Star Raids",
+   "canBeShiny": false,
+   "types": [],
+   "combatPower": {
+    "normal": {
+     "min": 541,
+     "max": 629
     },
-    {
-     "name": "dragon",
-     "image": "https://leekduck.com/assets/img/types/dragon.png"
+    "boosted": {
+     "min": 677,
+     "max": 787
     }
-   ],
+   },
+   "boostedWeather": [],
+   "image": "https://www.snacknap.com/assets/img/icon-shadow.png"
+  },
+  {
+   "name": "Dialga",
+   "tier": "5-Star Raids",
+   "canBeShiny": false,
+   "types": [],
    "combatPower": {
     "normal": {
      "min": 2145,
@@ -466,17 +413,8 @@
      "max": 2884
     }
    },
-   "boostedWeather": [
-    {
-     "name": "snow",
-     "image": "https://leekduck.com/assets/img/weather/snowy.png"
-    },
-    {
-     "name": "windy",
-     "image": "https://leekduck.com/assets/img/weather/windy.png"
-    }
-   ],
-   "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm483.icon.png"
+   "boostedWeather": [],
+   "image": "https://www.snacknap.com/assets/img/icon-shadow.png"
   }
  ]
 }
