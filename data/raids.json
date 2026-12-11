@@ -1,6 +1,6 @@
 {
  "source": "https://www.snacknap.com/raids",
- "updated": "2026-12-11T06:33:16+00:00",
+ "updated": "2026-12-11T21:37:25+00:00",
  "items": [
   {
    "name": "Bagon",
@@ -50,6 +50,28 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/996.webp?v=1796245121"
   },
   {
+   "name": "Pikachu (Astronaut)",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "electric"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 493,
+     "max": 536
+    },
+    "boosted": {
+     "min": 616,
+     "max": 670
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f3357.webp?v=1796245121"
+  },
+  {
    "name": "Pikachu (Anniversary 2026)",
    "tier": "1-Star Raids",
    "canBeShiny": true,
@@ -94,29 +116,26 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/725.webp?v=1796245121"
   },
   {
-   "name": "Garchomp",
+   "name": "Raichu",
    "tier": "3-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [
     {
-     "name": "dragon"
-    },
-    {
-     "name": "ground"
+     "name": "electric"
     }
    ],
    "combatPower": {
     "normal": {
-     "min": 2174,
-     "max": 2264
+     "min": 1180,
+     "max": 1247
     },
     "boosted": {
-     "min": 2718,
-     "max": 2830
+     "min": 1476,
+     "max": 1558
     }
    },
    "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/445.webp?v=1796245121"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/26.webp?v=1796245121"
   },
   {
    "name": "Rillaboom",
@@ -141,26 +160,29 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/812.webp?v=1796245121"
   },
   {
-   "name": "Raichu",
+   "name": "Garchomp",
    "tier": "3-Star Raids",
-   "canBeShiny": true,
+   "canBeShiny": false,
    "types": [
     {
-     "name": "electric"
+     "name": "dragon"
+    },
+    {
+     "name": "ground"
     }
    ],
    "combatPower": {
     "normal": {
-     "min": 1180,
-     "max": 1247
+     "min": 2174,
+     "max": 2264
     },
     "boosted": {
-     "min": 1476,
-     "max": 1558
+     "min": 2718,
+     "max": 2830
     }
    },
    "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/26.webp?v=1796245121"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/445.webp?v=1796245121"
   },
   {
    "name": "Latias",
@@ -188,53 +210,6 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/380.webp?v=1796245121"
   },
   {
-   "name": "Latios",
-   "tier": "5-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "dragon"
-    },
-    {
-     "name": "psychic"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 2090,
-     "max": 2178
-    },
-    "boosted": {
-     "min": 2613,
-     "max": 2723
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/381.webp?v=1796245121"
-  },
-  {
-   "name": "Regidrago",
-   "tier": "5-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "dragon"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 1614,
-     "max": 1699
-    },
-    "boosted": {
-     "min": 2017,
-     "max": 2124
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/895.webp?v=1796245121"
-  },
-  {
    "name": "Regieleki",
    "tier": "5-Star Raids",
    "canBeShiny": true,
@@ -257,29 +232,26 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/894.webp?v=1796245121"
   },
   {
-   "name": "Terrakion",
+   "name": "Regidrago",
    "tier": "5-Star Raids",
    "canBeShiny": true,
    "types": [
     {
-     "name": "rock"
-    },
-    {
-     "name": "fighting"
+     "name": "dragon"
     }
    ],
    "combatPower": {
     "normal": {
-     "min": 2026,
-     "max": 2113
+     "min": 1614,
+     "max": 1699
     },
     "boosted": {
-     "min": 2533,
-     "max": 2641
+     "min": 2017,
+     "max": 2124
     }
    },
    "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/639.webp?v=1796245121"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/895.webp?v=1796245121"
   },
   {
    "name": "Virizion",
@@ -332,6 +304,31 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/638.webp?v=1796245121"
   },
   {
+   "name": "Terrakion",
+   "tier": "5-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "rock"
+    },
+    {
+     "name": "fighting"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 2026,
+     "max": 2113
+    },
+    "boosted": {
+     "min": 2533,
+     "max": 2641
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/639.webp?v=1796245121"
+  },
+  {
    "name": "Heatran",
    "tier": "5-Star Raids",
    "canBeShiny": true,
@@ -357,6 +354,31 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/485.webp?v=1796245121"
   },
   {
+   "name": "Latios",
+   "tier": "5-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "dragon"
+    },
+    {
+     "name": "psychic"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 2090,
+     "max": 2178
+    },
+    "boosted": {
+     "min": 2613,
+     "max": 2723
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/381.webp?v=1796245121"
+  },
+  {
    "name": "Mega Gengar",
    "tier": "Mega Raids",
    "canBeShiny": true,
@@ -380,6 +402,31 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/94_e1.webp?v=1796245121"
+  },
+  {
+   "name": "Shadow Inkay",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "dark"
+    },
+    {
+     "name": "psychic"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 453,
+     "max": 529
+    },
+    "boosted": {
+     "min": 567,
+     "max": 662
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/686.webp?v=1796245121"
   },
   {
    "name": "Shadow Dratini",
@@ -426,29 +473,29 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/331.webp?v=1796245121"
   },
   {
-   "name": "Shadow Inkay",
-   "tier": "1-Star Raids",
+   "name": "Shadow Onix",
+   "tier": "3-Star Raids",
    "canBeShiny": true,
    "types": [
     {
-     "name": "dark"
+     "name": "rock"
     },
     {
-     "name": "psychic"
+     "name": "ground"
     }
    ],
    "combatPower": {
     "normal": {
-     "min": 453,
-     "max": 529
+     "min": 541,
+     "max": 629
     },
     "boosted": {
-     "min": 567,
-     "max": 662
+     "min": 677,
+     "max": 787
     }
    },
    "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/686.webp?v=1796245121"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/95.webp?v=1796245121"
   },
   {
    "name": "Shadow Lapras",
@@ -496,31 +543,6 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/234.webp?v=1796245121"
-  },
-  {
-   "name": "Shadow Onix",
-   "tier": "3-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "rock"
-    },
-    {
-     "name": "ground"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 541,
-     "max": 629
-    },
-    "boosted": {
-     "min": 677,
-     "max": 787
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/95.webp?v=1796245121"
   },
   {
    "name": "Shadow Dialga",
