@@ -16,7 +16,11 @@ jobs:
       - run: pip install requests beautifulsoup4
       - run: python scripts/scrape_snacknap.py
         continue-on-error: true
-      - run: python scripts/scrape_leekduck_raids.py
+      - id: snackraids
+        run: python scripts/scrape_snacknap_raids.py
+        continue-on-error: true
+      - if: steps.snackraids.outcome == 'failure'
+        run: python scripts/scrape_leekduck_raids.py
         continue-on-error: true
       - name: Commit if changed
         run: |
