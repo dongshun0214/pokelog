@@ -67,6 +67,12 @@ def parse(html, base=URL):
         if not tier:
             continue
         types = [w for w in head.lower().split() if w in TYPES]
+        for i in imgs:
+            for k in ("alt", "title", "src", "data-src"):
+                v = (i.get(k) or "").lower().rsplit("/", 1)[-1]
+                for w in re.split(r"[^a-z]+", v):
+                    if w in TYPES:
+                        types.append(w)
         cps = [(int(x), int(y)) for x, y in re.findall(r"CP\s*(\d+)\s*-\s*(\d+)", text)]
         sprite = ""
         for i in imgs:

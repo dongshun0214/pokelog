@@ -1470,7 +1470,7 @@ const MAXT={};
 function nk(x){return String(x).toLowerCase().replace(/[^a-z0-9]/g,'')}
 function fillMax(b){
   if(b.types.length&&b.image||!PK.list)return b;
-  const hit=PK.list.find(x=>x.en&&nk(x.en)===nk(String(b.name).replace(/^(gigantamax|dynamax)\s+/i,'').replace(/\s*\(.*\)\s*$/,'')));
+  const hit=PK.list.find(x=>x.en&&nk(x.en)===nk(String(b.name).replace(/^((gigantamax|dynamax|shadow|mega|primal)\s+)+/i,'').replace(/\s+[xy]$/i,'').replace(/\s*\(.*\)\s*$/,'')));
   if(!hit)return b;
   const info=MAXT[hit.id];
   if(!info&&!MAXT['p'+hit.id]){MAXT['p'+hit.id]=1;pkInfo(hit.id).then(i=>{MAXT[hit.id]=i;if(current==='boss')goRefresh()}).catch(()=>{})}
@@ -1550,7 +1550,7 @@ function maxActiveAll(){
 }
 function bossListHtml(){
   const isMax=UI.bossMode==='max';
-  const raid=GO.raids.filter(b=>!b.max&&bossPass(b)).sort((a,b)=>(+raidStar(b)-+raidStar(a))||(kindRank(a)-kindRank(b)));
+  const raid=GO.raids.filter(b=>!b.max).map(fillMax).filter(bossPass).sort((a,b)=>(+raidStar(b)-+raidStar(a))||(kindRank(a)-kindRank(b)));
   const {all:mxAll,dup,mkey}=maxActiveAll();
   const mx=mxAll.filter(bossPass);
   const soon=(UI.bStars.length||UI.bKinds.length)?[]:maxBosses(true).filter(b=>!dup(b,mkey(b))&&bossQ(b));
