@@ -1,15 +1,12 @@
 {
  "source": "https://www.snacknap.com/raids",
- "updated": "2026-12-11T06:31:58+00:00",
+ "updated": "2026-12-11T06:33:16+00:00",
  "items": [
   {
    "name": "Bagon",
    "tier": "1-Star Raids",
    "canBeShiny": true,
    "types": [
-    {
-     "name": "dark"
-    },
     {
      "name": "dragon"
     }
@@ -32,9 +29,6 @@
    "tier": "1-Star Raids",
    "canBeShiny": true,
    "types": [
-    {
-     "name": "dark"
-    },
     {
      "name": "dragon"
     },
@@ -60,9 +54,6 @@
    "tier": "1-Star Raids",
    "canBeShiny": true,
    "types": [
-    {
-     "name": "dark"
-    },
     {
      "name": "electric"
     }
@@ -155,9 +146,6 @@
    "canBeShiny": true,
    "types": [
     {
-     "name": "dark"
-    },
-    {
      "name": "electric"
     }
    ],
@@ -179,9 +167,6 @@
    "tier": "5-Star Raids",
    "canBeShiny": true,
    "types": [
-    {
-     "name": "dark"
-    },
     {
      "name": "dragon"
     },
@@ -208,9 +193,6 @@
    "canBeShiny": true,
    "types": [
     {
-     "name": "dark"
-    },
-    {
      "name": "dragon"
     },
     {
@@ -236,9 +218,6 @@
    "canBeShiny": true,
    "types": [
     {
-     "name": "dark"
-    },
-    {
      "name": "dragon"
     }
    ],
@@ -261,9 +240,6 @@
    "canBeShiny": true,
    "types": [
     {
-     "name": "dark"
-    },
-    {
      "name": "electric"
     }
    ],
@@ -285,9 +261,6 @@
    "tier": "5-Star Raids",
    "canBeShiny": true,
    "types": [
-    {
-     "name": "dark"
-    },
     {
      "name": "rock"
     },
@@ -314,9 +287,6 @@
    "canBeShiny": true,
    "types": [
     {
-     "name": "dark"
-    },
-    {
      "name": "grass"
     },
     {
@@ -341,9 +311,6 @@
    "tier": "5-Star Raids",
    "canBeShiny": true,
    "types": [
-    {
-     "name": "dark"
-    },
     {
      "name": "steel"
     },
@@ -370,9 +337,6 @@
    "canBeShiny": true,
    "types": [
     {
-     "name": "dark"
-    },
-    {
      "name": "fire"
     },
     {
@@ -397,9 +361,6 @@
    "tier": "Mega Raids",
    "canBeShiny": true,
    "types": [
-    {
-     "name": "dark"
-    },
     {
      "name": "ghost"
     },
@@ -426,9 +387,6 @@
    "canBeShiny": true,
    "types": [
     {
-     "name": "dark"
-    },
-    {
      "name": "dragon"
     }
    ],
@@ -450,9 +408,6 @@
    "tier": "1-Star Raids",
    "canBeShiny": true,
    "types": [
-    {
-     "name": "dark"
-    },
     {
      "name": "grass"
     }
@@ -501,9 +456,6 @@
    "canBeShiny": true,
    "types": [
     {
-     "name": "dark"
-    },
-    {
      "name": "water"
     },
     {
@@ -529,9 +481,6 @@
    "canBeShiny": true,
    "types": [
     {
-     "name": "dark"
-    },
-    {
      "name": "normal"
     }
    ],
@@ -553,9 +502,6 @@
    "tier": "3-Star Raids",
    "canBeShiny": true,
    "types": [
-    {
-     "name": "dark"
-    },
     {
      "name": "rock"
     },
@@ -581,9 +527,6 @@
    "tier": "5-Star Raids",
    "canBeShiny": true,
    "types": [
-    {
-     "name": "dark"
-    },
     {
      "name": "steel"
     },
