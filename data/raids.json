@@ -1,6 +1,6 @@
 {
  "source": "https://www.snacknap.com/raids",
- "updated": "2026-12-11T21:37:25+00:00",
+ "updated": "2026-12-12T11:39:29+00:00",
  "items": [
   {
    "name": "Bagon",
@@ -96,7 +96,7 @@
   {
    "name": "Litten",
    "tier": "1-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [
     {
      "name": "fire"
@@ -140,7 +140,7 @@
   {
    "name": "Rillaboom",
    "tier": "3-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [
     {
      "name": "grass"
@@ -162,7 +162,7 @@
   {
    "name": "Garchomp",
    "tier": "3-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [
     {
      "name": "dragon"
