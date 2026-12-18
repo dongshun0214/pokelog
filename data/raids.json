@@ -1,6 +1,6 @@
 {
  "source": "https://www.snacknap.com/raids",
- "updated": "2026-12-18T00:04:33+00:00",
+ "updated": "2026-12-18T06:04:50+00:00",
  "items": [
   {
    "name": "Helioptile",
@@ -28,29 +28,26 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/694.webp?v=1796245121"
   },
   {
-   "name": "Bronzor",
+   "name": "Pikachu (Anniversary 2026)",
    "tier": "1-Star Raids",
    "canBeShiny": true,
    "types": [
     {
-     "name": "steel"
-    },
-    {
-     "name": "psychic"
+     "name": "electric"
     }
    ],
    "combatPower": {
     "normal": {
-     "min": 305,
-     "max": 344
+     "min": 493,
+     "max": 536
     },
     "boosted": {
-     "min": 381,
-     "max": 430
+     "min": 616,
+     "max": 670
     }
    },
    "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/436.webp?v=1796245121"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f3348.webp?v=1796245121"
   },
   {
    "name": "Hisuian Growlithe",
@@ -76,6 +73,31 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/58_f2792.webp?v=1796245121"
+  },
+  {
+   "name": "Bronzor",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "steel"
+    },
+    {
+     "name": "psychic"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 305,
+     "max": 344
+    },
+    "boosted": {
+     "min": 381,
+     "max": 430
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/436.webp?v=1796245121"
   },
   {
    "name": "Dedenne",
@@ -250,6 +272,28 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/331.webp?v=1796245121"
   },
   {
+   "name": "Shadow Dratini",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "dragon"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 495,
+     "max": 574
+    },
+    "boosted": {
+     "min": 618,
+     "max": 717
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/147.webp?v=1796245121"
+  },
+  {
    "name": "Shadow Inkay",
    "tier": "1-Star Raids",
    "canBeShiny": true,
@@ -275,48 +319,29 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/686.webp?v=1796245121"
   },
   {
-   "name": "Shadow Dratini",
-   "tier": "1-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "dragon"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 495,
-     "max": 574
-    },
-    "boosted": {
-     "min": 618,
-     "max": 717
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/147.webp?v=1796245121"
-  },
-  {
-   "name": "Shadow Stantler",
+   "name": "Shadow Lapras",
    "tier": "3-Star Raids",
    "canBeShiny": true,
    "types": [
     {
-     "name": "normal"
+     "name": "water"
+    },
+    {
+     "name": "ice"
     }
    ],
    "combatPower": {
     "normal": {
-     "min": 1118,
-     "max": 1236
+     "min": 1377,
+     "max": 1509
     },
     "boosted": {
-     "min": 1398,
-     "max": 1546
+     "min": 1721,
+     "max": 1886
     }
    },
    "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/234.webp?v=1796245121"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/131.webp?v=1796245121"
   },
   {
    "name": "Shadow Onix",
@@ -344,29 +369,26 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/95.webp?v=1796245121"
   },
   {
-   "name": "Shadow Lapras",
+   "name": "Shadow Stantler",
    "tier": "3-Star Raids",
    "canBeShiny": true,
    "types": [
     {
-     "name": "water"
-    },
-    {
-     "name": "ice"
+     "name": "normal"
     }
    ],
    "combatPower": {
     "normal": {
-     "min": 1377,
-     "max": 1509
+     "min": 1118,
+     "max": 1236
     },
     "boosted": {
-     "min": 1721,
-     "max": 1886
+     "min": 1398,
+     "max": 1546
     }
    },
    "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/131.webp?v=1796245121"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/234.webp?v=1796245121"
   },
   {
    "name": "Shadow Dialga",
