@@ -1,76 +1,7 @@
 {
  "source": "https://www.snacknap.com/raids",
- "updated": "2026-12-19T13:44:26+00:00",
+ "updated": "2026-12-19T23:47:32+00:00",
  "items": [
-  {
-   "name": "Bronzor",
-   "tier": "1-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "steel"
-    },
-    {
-     "name": "psychic"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 305,
-     "max": 344
-    },
-    "boosted": {
-     "min": 381,
-     "max": 430
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/436.webp?v=1797578221"
-  },
-  {
-   "name": "Pikachu (Anniversary 2026)",
-   "tier": "1-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "electric"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 493,
-     "max": 536
-    },
-    "boosted": {
-     "min": 616,
-     "max": 670
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f3348.webp?v=1797578221"
-  },
-  {
-   "name": "Pikachu (Copy 2019)",
-   "tier": "1-Star Raids",
-   "canBeShiny": false,
-   "types": [
-    {
-     "name": "electric"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 493,
-     "max": 536
-    },
-    "boosted": {
-     "min": 616,
-     "max": 670
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f949.webp?v=1797578221"
-  },
   {
    "name": "Dedenne",
    "tier": "1-Star Raids",
@@ -95,53 +26,6 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/702.webp?v=1797578221"
-  },
-  {
-   "name": "Hisuian Growlithe",
-   "tier": "1-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "fire"
-    },
-    {
-     "name": "rock"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 703,
-     "max": 755
-    },
-    "boosted": {
-     "min": 879,
-     "max": 944
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/58_f2792.webp?v=1797578221"
-  },
-  {
-   "name": "Pikachu (Astronaut)",
-   "tier": "1-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "electric"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 493,
-     "max": 536
-    },
-    "boosted": {
-     "min": 616,
-     "max": 670
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f3357.webp?v=1797578221"
   },
   {
    "name": "Helioptile",
@@ -169,6 +53,56 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/694.webp?v=1797578221"
   },
   {
+   "name": "Bronzor",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "steel"
+    },
+    {
+     "name": "psychic"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 305,
+     "max": 344
+    },
+    "boosted": {
+     "min": 381,
+     "max": 430
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/436.webp?v=1797578221"
+  },
+  {
+   "name": "Hisuian Growlithe",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "fire"
+    },
+    {
+     "name": "rock"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 703,
+     "max": 755
+    },
+    "boosted": {
+     "min": 879,
+     "max": 944
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/58_f2792.webp?v=1797578221"
+  },
+  {
    "name": "Alolan Golem",
    "tier": "3-Star Raids",
    "canBeShiny": true,
@@ -194,76 +128,29 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/76_f72.webp?v=1797578221"
   },
   {
-   "name": "Blastoise (Clone)",
+   "name": "Magneton",
    "tier": "3-Star Raids",
-   "canBeShiny": false,
+   "canBeShiny": true,
    "types": [
     {
-     "name": "water"
+     "name": "electric"
+    },
+    {
+     "name": "steel"
     }
    ],
    "combatPower": {
     "normal": {
-     "min": 1338,
-     "max": 1409
+     "min": 1348,
+     "max": 1420
     },
     "boosted": {
-     "min": 1673,
-     "max": 1761
+     "min": 1686,
+     "max": 1775
     }
    },
    "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/9_f952.webp?v=1797578221"
-  },
-  {
-   "name": "Venusaur (Clone)",
-   "tier": "3-Star Raids",
-   "canBeShiny": false,
-   "types": [
-    {
-     "name": "grass"
-    },
-    {
-     "name": "poison"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 1480,
-     "max": 1554
-    },
-    "boosted": {
-     "min": 1851,
-     "max": 1943
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/3_f950.webp?v=1797578221"
-  },
-  {
-   "name": "Charizard (Clone)",
-   "tier": "3-Star Raids",
-   "canBeShiny": false,
-   "types": [
-    {
-     "name": "fire"
-    },
-    {
-     "name": "flying"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 1574,
-     "max": 1651
-    },
-    "boosted": {
-     "min": 1968,
-     "max": 2064
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/6_f951.webp?v=1797578221"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/82.webp?v=1797578221"
   },
   {
    "name": "Alolan Marowak",
@@ -289,31 +176,6 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/105_f80.webp?v=1797578221"
-  },
-  {
-   "name": "Magneton",
-   "tier": "3-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "electric"
-    },
-    {
-     "name": "steel"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 1348,
-     "max": 1420
-    },
-    "boosted": {
-     "min": 1686,
-     "max": 1775
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/82.webp?v=1797578221"
   },
   {
    "name": "Mewtwo (Armored)",
@@ -388,28 +250,6 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/227_e1.webp?v=1797578221"
   },
   {
-   "name": "Shadow Dratini",
-   "tier": "1-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "dragon"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 495,
-     "max": 574
-    },
-    "boosted": {
-     "min": 618,
-     "max": 717
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/147.webp?v=1797578221"
-  },
-  {
    "name": "Shadow Cacnea",
    "tier": "1-Star Raids",
    "canBeShiny": true,
@@ -455,6 +295,50 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/686.webp?v=1797578221"
+  },
+  {
+   "name": "Shadow Dratini",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "dragon"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 495,
+     "max": 574
+    },
+    "boosted": {
+     "min": 618,
+     "max": 717
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/147.webp?v=1797578221"
+  },
+  {
+   "name": "Shadow Stantler",
+   "tier": "3-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "normal"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 1118,
+     "max": 1236
+    },
+    "boosted": {
+     "min": 1398,
+     "max": 1546
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/234.webp?v=1797578221"
   },
   {
    "name": "Shadow Lapras",
@@ -505,28 +389,6 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/95.webp?v=1797578221"
-  },
-  {
-   "name": "Shadow Stantler",
-   "tier": "3-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "normal"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 1118,
-     "max": 1236
-    },
-    "boosted": {
-     "min": 1398,
-     "max": 1546
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/234.webp?v=1797578221"
   },
   {
    "name": "Shadow Dialga",
