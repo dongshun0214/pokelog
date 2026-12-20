@@ -1,6 +1,6 @@
 {
  "source": "https://www.snacknap.com/raids",
- "updated": "2026-12-20T02:59:04+00:00",
+ "updated": "2026-12-20T09:06:14+00:00",
  "items": [
   {
    "name": "Bronzor",
@@ -28,6 +28,50 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/436.webp?v=1797578221"
   },
   {
+   "name": "Pikachu (Anniversary 2026)",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "electric"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 493,
+     "max": 536
+    },
+    "boosted": {
+     "min": 616,
+     "max": 670
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f3348.webp?v=1797578221"
+  },
+  {
+   "name": "Pikachu (Copy 2019)",
+   "tier": "1-Star Raids",
+   "canBeShiny": false,
+   "types": [
+    {
+     "name": "electric"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 493,
+     "max": 536
+    },
+    "boosted": {
+     "min": 616,
+     "max": 670
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f949.webp?v=1797578221"
+  },
+  {
    "name": "Dedenne",
    "tier": "1-Star Raids",
    "canBeShiny": true,
@@ -53,50 +97,6 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/702.webp?v=1797578221"
   },
   {
-   "name": "Pikachu (Copy 2019)",
-   "tier": "1-Star Raids",
-   "canBeShiny": false,
-   "types": [
-    {
-     "name": "electric"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 493,
-     "max": 536
-    },
-    "boosted": {
-     "min": 616,
-     "max": 670
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f949.webp?v=1797578221"
-  },
-  {
-   "name": "Pikachu (Anniversary 2026)",
-   "tier": "1-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "electric"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 493,
-     "max": 536
-    },
-    "boosted": {
-     "min": 616,
-     "max": 670
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f3348.webp?v=1797578221"
-  },
-  {
    "name": "Hisuian Growlithe",
    "tier": "1-Star Raids",
    "canBeShiny": true,
@@ -120,6 +120,28 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/58_f2792.webp?v=1797578221"
+  },
+  {
+   "name": "Pikachu (Astronaut)",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "electric"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 493,
+     "max": 536
+    },
+    "boosted": {
+     "min": 616,
+     "max": 670
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f3357.webp?v=1797578221"
   },
   {
    "name": "Helioptile",
@@ -388,6 +410,28 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/147.webp?v=1797578221"
   },
   {
+   "name": "Shadow Cacnea",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "grass"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 618,
+     "max": 709
+    },
+    "boosted": {
+     "min": 773,
+     "max": 887
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/331.webp?v=1797578221"
+  },
+  {
    "name": "Shadow Inkay",
    "tier": "1-Star Raids",
    "canBeShiny": true,
@@ -411,28 +455,6 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/686.webp?v=1797578221"
-  },
-  {
-   "name": "Shadow Cacnea",
-   "tier": "1-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "grass"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 618,
-     "max": 709
-    },
-    "boosted": {
-     "min": 773,
-     "max": 887
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/331.webp?v=1797578221"
   },
   {
    "name": "Shadow Lapras",
