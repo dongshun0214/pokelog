@@ -1,6 +1,6 @@
 {
  "source": "https://www.snacknap.com/raids",
- "updated": "2026-12-21T01:52:20+00:00",
+ "updated": "2026-12-21T08:10:53+00:00",
  "items": [
   {
    "name": "Helioptile",
@@ -28,7 +28,7 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/694.webp?v=1797796172"
   },
   {
-   "name": "Pikachu (Anniversary 2026)",
+   "name": "Pikachu (Astronaut)",
    "tier": "1-Star Raids",
    "canBeShiny": true,
    "types": [
@@ -47,7 +47,7 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f3348.webp?v=1797796172"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f3357.webp?v=1797796172"
   },
   {
    "name": "Hisuian Growlithe",
@@ -73,6 +73,28 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/58_f2792.webp?v=1797796172"
+  },
+  {
+   "name": "Pikachu (Anniversary 2026)",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "electric"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 493,
+     "max": 536
+    },
+    "boosted": {
+     "min": 616,
+     "max": 670
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f3348.webp?v=1797796172"
   },
   {
    "name": "Bronzor",
@@ -319,31 +341,6 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/686.webp?v=1797796172"
   },
   {
-   "name": "Shadow Lapras",
-   "tier": "3-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "water"
-    },
-    {
-     "name": "ice"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 1377,
-     "max": 1509
-    },
-    "boosted": {
-     "min": 1721,
-     "max": 1886
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/131.webp?v=1797796172"
-  },
-  {
    "name": "Shadow Onix",
    "tier": "3-Star Raids",
    "canBeShiny": true,
@@ -367,6 +364,31 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/95.webp?v=1797796172"
+  },
+  {
+   "name": "Shadow Lapras",
+   "tier": "3-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "water"
+    },
+    {
+     "name": "ice"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 1377,
+     "max": 1509
+    },
+    "boosted": {
+     "min": 1721,
+     "max": 1886
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/131.webp?v=1797796172"
   },
   {
    "name": "Shadow Stantler",
