@@ -1,7 +1,29 @@
 {
  "source": "https://www.snacknap.com/raids",
- "updated": "2026-12-23T01:53:49+00:00",
+ "updated": "2026-12-23T08:06:21+00:00",
  "items": [
+  {
+   "name": "Rolycoly",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "rock"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 315,
+     "max": 349
+    },
+    "boosted": {
+     "min": 393,
+     "max": 437
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/837.webp?v=1797796172"
+  },
   {
    "name": "Dedenne (Winter 2024)",
    "tier": "1-Star Raids",
@@ -50,6 +72,28 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/831_c80.webp?v=1797796172"
   },
   {
+   "name": "Pikachu (Astronaut)",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "electric"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 493,
+     "max": 536
+    },
+    "boosted": {
+     "min": 616,
+     "max": 670
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f3357.webp?v=1797796172"
+  },
+  {
    "name": "Pikachu (Anniversary 2026)",
    "tier": "1-Star Raids",
    "canBeShiny": true,
@@ -70,28 +114,6 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f3348.webp?v=1797796172"
-  },
-  {
-   "name": "Rolycoly",
-   "tier": "1-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "rock"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 315,
-     "max": 349
-    },
-    "boosted": {
-     "min": 393,
-     "max": 437
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/837.webp?v=1797796172"
   },
   {
    "name": "Clodsire (Winter 2026)",
@@ -119,26 +141,29 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/980_f3371.webp?v=1797796172"
   },
   {
-   "name": "Tangrowth (Winter 2026)",
+   "name": "Charjabug (Winter 2025)",
    "tier": "3-Star Raids",
    "canBeShiny": true,
    "types": [
     {
-     "name": "grass"
+     "name": "bug"
+    },
+    {
+     "name": "electric"
     }
    ],
    "combatPower": {
     "normal": {
-     "min": 1653,
-     "max": 1731
+     "min": 912,
+     "max": 970
     },
     "boosted": {
-     "min": 2067,
-     "max": 2164
+     "min": 1140,
+     "max": 1212
     }
    },
    "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/465_f3373.webp?v=1797796172"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/737_f3316.webp?v=1797796172"
   },
   {
    "name": "Sudowoodo (Winter 2025)",
@@ -163,29 +188,26 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/185_f3315.webp?v=1797796172"
   },
   {
-   "name": "Charjabug (Winter 2025)",
+   "name": "Tangrowth (Winter 2026)",
    "tier": "3-Star Raids",
    "canBeShiny": true,
    "types": [
     {
-     "name": "bug"
-    },
-    {
-     "name": "electric"
+     "name": "grass"
     }
    ],
    "combatPower": {
     "normal": {
-     "min": 912,
-     "max": 970
+     "min": 1653,
+     "max": 1731
     },
     "boosted": {
-     "min": 1140,
-     "max": 1212
+     "min": 2067,
+     "max": 2164
     }
    },
    "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/737_f3316.webp?v=1797796172"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/465_f3373.webp?v=1797796172"
   },
   {
    "name": "Ho-Oh",
@@ -285,6 +307,28 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/227_e1.webp?v=1797796172"
   },
   {
+   "name": "Shadow Cacnea",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "grass"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 618,
+     "max": 709
+    },
+    "boosted": {
+     "min": 773,
+     "max": 887
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/331.webp?v=1797796172"
+  },
+  {
    "name": "Shadow Inkay",
    "tier": "1-Star Raids",
    "canBeShiny": true,
@@ -332,26 +376,29 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/147.webp?v=1797796172"
   },
   {
-   "name": "Shadow Cacnea",
-   "tier": "1-Star Raids",
+   "name": "Shadow Onix",
+   "tier": "3-Star Raids",
    "canBeShiny": true,
    "types": [
     {
-     "name": "grass"
+     "name": "rock"
+    },
+    {
+     "name": "ground"
     }
    ],
    "combatPower": {
     "normal": {
-     "min": 618,
-     "max": 709
+     "min": 541,
+     "max": 629
     },
     "boosted": {
-     "min": 773,
-     "max": 887
+     "min": 677,
+     "max": 787
     }
    },
    "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/331.webp?v=1797796172"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/95.webp?v=1797796172"
   },
   {
    "name": "Shadow Lapras",
@@ -377,31 +424,6 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/131.webp?v=1797796172"
-  },
-  {
-   "name": "Shadow Onix",
-   "tier": "3-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "rock"
-    },
-    {
-     "name": "ground"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 541,
-     "max": 629
-    },
-    "boosted": {
-     "min": 677,
-     "max": 787
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/95.webp?v=1797796172"
   },
   {
    "name": "Shadow Stantler",
