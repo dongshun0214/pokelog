@@ -1,6 +1,6 @@
 {
  "source": "https://www.snacknap.com/raids",
- "updated": "2026-12-26T01:56:43+00:00",
+ "updated": "2026-12-26T08:05:42+00:00",
  "items": [
   {
    "name": "Dedenne (Winter 2024)",
@@ -50,7 +50,7 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/831_c80.webp?v=1797796172"
   },
   {
-   "name": "Pikachu (Anniversary 2026)",
+   "name": "Pikachu (Astronaut)",
    "tier": "1-Star Raids",
    "canBeShiny": true,
    "types": [
@@ -69,7 +69,7 @@
     }
    },
    "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f3348.webp?v=1797796172"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f3357.webp?v=1797796172"
   },
   {
    "name": "Rolycoly",
@@ -92,6 +92,28 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/837.webp?v=1797796172"
+  },
+  {
+   "name": "Pikachu (Anniversary 2026)",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "electric"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 493,
+     "max": 536
+    },
+    "boosted": {
+     "min": 616,
+     "max": 670
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f3348.webp?v=1797796172"
   },
   {
    "name": "Clodsire (Winter 2026)",
@@ -260,28 +282,6 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/686.webp?v=1797796172"
   },
   {
-   "name": "Shadow Dratini",
-   "tier": "1-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "dragon"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 495,
-     "max": 574
-    },
-    "boosted": {
-     "min": 618,
-     "max": 717
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/147.webp?v=1797796172"
-  },
-  {
    "name": "Shadow Cacnea",
    "tier": "1-Star Raids",
    "canBeShiny": true,
@@ -304,26 +304,26 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/331.webp?v=1797796172"
   },
   {
-   "name": "Shadow Stantler",
-   "tier": "3-Star Raids",
+   "name": "Shadow Dratini",
+   "tier": "1-Star Raids",
    "canBeShiny": true,
    "types": [
     {
-     "name": "normal"
+     "name": "dragon"
     }
    ],
    "combatPower": {
     "normal": {
-     "min": 1118,
-     "max": 1236
+     "min": 495,
+     "max": 574
     },
     "boosted": {
-     "min": 1398,
-     "max": 1546
+     "min": 618,
+     "max": 717
     }
    },
    "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/234.webp?v=1797796172"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/147.webp?v=1797796172"
   },
   {
    "name": "Shadow Lapras",
@@ -374,6 +374,28 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/95.webp?v=1797796172"
+  },
+  {
+   "name": "Shadow Stantler",
+   "tier": "3-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "normal"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 1118,
+     "max": 1236
+    },
+    "boosted": {
+     "min": 1398,
+     "max": 1546
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/234.webp?v=1797796172"
   },
   {
    "name": "Shadow Dialga",
