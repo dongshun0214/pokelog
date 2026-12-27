@@ -1,6 +1,6 @@
 {
  "source": "https://www.snacknap.com/raids",
- "updated": "2026-12-26T23:15:36+00:00",
+ "updated": "2026-12-27T03:39:24+00:00",
  "items": [
   {
    "name": "Dedenne (Winter 2024)",
@@ -48,6 +48,28 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/831_c80.webp?v=1797796172"
+  },
+  {
+   "name": "Pikachu (Anniversary 2026)",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "electric"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 493,
+     "max": 536
+    },
+    "boosted": {
+     "min": 616,
+     "max": 670
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f3348.webp?v=1797796172"
   },
   {
    "name": "Rolycoly",
