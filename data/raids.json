@@ -1,28 +1,31 @@
 {
  "source": "https://www.snacknap.com/raids",
- "updated": "2026-12-28T20:29:32+00:00",
+ "updated": "2026-12-29T03:21:46+00:00",
  "items": [
   {
-   "name": "Nacli",
+   "name": "Jigglypuff (Ribbon)",
    "tier": "1-Star Raids",
    "canBeShiny": false,
    "types": [
     {
-     "name": "rock"
+     "name": "normal"
+    },
+    {
+     "name": "fairy"
     }
    ],
    "combatPower": {
     "normal": {
-     "min": 508,
-     "max": 552
+     "min": 370,
+     "max": 413
     },
     "boosted": {
-     "min": 635,
-     "max": 690
+     "min": 463,
+     "max": 517
     }
    },
    "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/932.webp?v=1797796172"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/39_c74.webp?v=1797796172"
   },
   {
    "name": "Espurr",
@@ -67,28 +70,6 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f3348.webp?v=1797796172"
-  },
-  {
-   "name": "Pikachu (Astronaut)",
-   "tier": "1-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "electric"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 493,
-     "max": 536
-    },
-    "boosted": {
-     "min": 616,
-     "max": 670
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f3357.webp?v=1797796172"
   },
   {
    "name": "Wooloo (Winter 2024)",
@@ -138,26 +119,26 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/702_c80.webp?v=1797796172"
   },
   {
-   "name": "Machop",
+   "name": "Rolycoly",
    "tier": "1-Star Raids",
    "canBeShiny": true,
    "types": [
     {
-     "name": "fighting"
+     "name": "rock"
     }
    ],
    "combatPower": {
     "normal": {
-     "min": 678,
-     "max": 730
+     "min": 315,
+     "max": 349
     },
     "boosted": {
-     "min": 848,
-     "max": 913
+     "min": 393,
+     "max": 437
     }
    },
    "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/66.webp?v=1797796172"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/837.webp?v=1797796172"
   },
   {
    "name": "Bergmite",
@@ -182,9 +163,53 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/712.webp?v=1797796172"
   },
   {
-   "name": "Rolycoly",
+   "name": "Pikachu (Jan 2023)",
    "tier": "1-Star Raids",
    "canBeShiny": true,
+   "types": [
+    {
+     "name": "electric"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 493,
+     "max": 536
+    },
+    "boosted": {
+     "min": 616,
+     "max": 670
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_c60.webp?v=1797796172"
+  },
+  {
+   "name": "Machop",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "fighting"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 678,
+     "max": 730
+    },
+    "boosted": {
+     "min": 848,
+     "max": 913
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/66.webp?v=1797796172"
+  },
+  {
+   "name": "Nacli",
+   "tier": "1-Star Raids",
+   "canBeShiny": false,
    "types": [
     {
      "name": "rock"
@@ -192,16 +217,41 @@
    ],
    "combatPower": {
     "normal": {
-     "min": 315,
-     "max": 349
+     "min": 508,
+     "max": 552
     },
     "boosted": {
-     "min": 393,
-     "max": 437
+     "min": 635,
+     "max": 690
     }
    },
    "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/837.webp?v=1797796172"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/932.webp?v=1797796172"
+  },
+  {
+   "name": "Hoothoot (Jan 2022)",
+   "tier": "1-Star Raids",
+   "canBeShiny": false,
+   "types": [
+    {
+     "name": "normal"
+    },
+    {
+     "name": "flying"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 349,
+     "max": 387
+    },
+    "boosted": {
+     "min": 436,
+     "max": 484
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/163_c54.webp?v=1797796172"
   },
   {
    "name": "Tangrowth (Winter 2026)",
@@ -436,6 +486,28 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/147.webp?v=1797796172"
   },
   {
+   "name": "Shadow Cacnea",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "grass"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 618,
+     "max": 709
+    },
+    "boosted": {
+     "min": 773,
+     "max": 887
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/331.webp?v=1797796172"
+  },
+  {
    "name": "Shadow Inkay",
    "tier": "1-Star Raids",
    "canBeShiny": true,
@@ -459,28 +531,6 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/686.webp?v=1797796172"
-  },
-  {
-   "name": "Shadow Cacnea",
-   "tier": "1-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "grass"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 618,
-     "max": 709
-    },
-    "boosted": {
-     "min": 773,
-     "max": 887
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/331.webp?v=1797796172"
   },
   {
    "name": "Shadow Lapras",
