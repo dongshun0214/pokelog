@@ -1,6 +1,6 @@
 {
  "source": "https://www.snacknap.com/raids",
- "updated": "2026-12-30T01:02:17+00:00",
+ "updated": "2026-12-30T08:51:11+00:00",
  "items": [
   {
    "name": "Jigglypuff (Ribbon)",
@@ -51,6 +51,50 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/163_c54.webp?v=1797796172"
+  },
+  {
+   "name": "Pikachu (Astronaut)",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "electric"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 493,
+     "max": 536
+    },
+    "boosted": {
+     "min": 616,
+     "max": 670
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f3357.webp?v=1797796172"
+  },
+  {
+   "name": "Pikachu (Anniversary 2026)",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "electric"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 493,
+     "max": 536
+    },
+    "boosted": {
+     "min": 616,
+     "max": 670
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/25_f3348.webp?v=1797796172"
   },
   {
    "name": "Pikachu (Jan 2023)",
@@ -219,12 +263,12 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/306.webp?v=1797796172"
   },
   {
-   "name": "Lugia",
+   "name": "Thundurus (Therian)",
    "tier": "5-Star Raids",
    "canBeShiny": true,
    "types": [
     {
-     "name": "psychic"
+     "name": "electric"
     },
     {
      "name": "flying"
@@ -232,16 +276,38 @@
    ],
    "combatPower": {
     "normal": {
-     "min": 2028,
-     "max": 2115
+     "min": 2002,
+     "max": 2091
     },
     "boosted": {
-     "min": 2535,
-     "max": 2645
+     "min": 2503,
+     "max": 2614
     }
    },
    "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/249.webp?v=1797796172"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/642_f143.webp?v=1797796172"
+  },
+  {
+   "name": "Tornadus (Therian)",
+   "tier": "5-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "flying"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 1756,
+     "max": 1837
+    },
+    "boosted": {
+     "min": 2196,
+     "max": 2296
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/641_f141.webp?v=1797796172"
   },
   {
    "name": "Landorus (Therian)",
@@ -269,34 +335,12 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/645_f145.webp?v=1797796172"
   },
   {
-   "name": "Tornadus (Therian)",
+   "name": "Lugia",
    "tier": "5-Star Raids",
    "canBeShiny": true,
    "types": [
     {
-     "name": "flying"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 1756,
-     "max": 1837
-    },
-    "boosted": {
-     "min": 2196,
-     "max": 2296
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/641_f141.webp?v=1797796172"
-  },
-  {
-   "name": "Thundurus (Therian)",
-   "tier": "5-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "electric"
+     "name": "psychic"
     },
     {
      "name": "flying"
@@ -304,16 +348,16 @@
    ],
    "combatPower": {
     "normal": {
-     "min": 2002,
-     "max": 2091
+     "min": 2028,
+     "max": 2115
     },
     "boosted": {
-     "min": 2503,
-     "max": 2614
+     "min": 2535,
+     "max": 2645
     }
    },
    "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/642_f143.webp?v=1797796172"
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/249.webp?v=1797796172"
   },
   {
    "name": "Mega Falinks",
@@ -358,6 +402,28 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/362_e1.webp?v=1797796172"
+  },
+  {
+   "name": "Shadow Dratini",
+   "tier": "1-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "dragon"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 495,
+     "max": 574
+    },
+    "boosted": {
+     "min": 618,
+     "max": 717
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/147.webp?v=1797796172"
   },
   {
    "name": "Shadow Cacnea",
@@ -407,28 +473,6 @@
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/686.webp?v=1797796172"
   },
   {
-   "name": "Shadow Dratini",
-   "tier": "1-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "dragon"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 495,
-     "max": 574
-    },
-    "boosted": {
-     "min": 618,
-     "max": 717
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/147.webp?v=1797796172"
-  },
-  {
    "name": "Shadow Stantler",
    "tier": "3-Star Raids",
    "canBeShiny": true,
@@ -449,31 +493,6 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/234.webp?v=1797796172"
-  },
-  {
-   "name": "Shadow Lapras",
-   "tier": "3-Star Raids",
-   "canBeShiny": true,
-   "types": [
-    {
-     "name": "water"
-    },
-    {
-     "name": "ice"
-    }
-   ],
-   "combatPower": {
-    "normal": {
-     "min": 1377,
-     "max": 1509
-    },
-    "boosted": {
-     "min": 1721,
-     "max": 1886
-    }
-   },
-   "boostedWeather": [],
-   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/131.webp?v=1797796172"
   },
   {
    "name": "Shadow Onix",
@@ -499,6 +518,31 @@
    },
    "boostedWeather": [],
    "image": "https://www.raids.nl/assets/img/sprites-v2/webp/95.webp?v=1797796172"
+  },
+  {
+   "name": "Shadow Lapras",
+   "tier": "3-Star Raids",
+   "canBeShiny": true,
+   "types": [
+    {
+     "name": "water"
+    },
+    {
+     "name": "ice"
+    }
+   ],
+   "combatPower": {
+    "normal": {
+     "min": 1377,
+     "max": 1509
+    },
+    "boosted": {
+     "min": 1721,
+     "max": 1886
+    }
+   },
+   "boostedWeather": [],
+   "image": "https://www.raids.nl/assets/img/sprites-v2/webp/131.webp?v=1797796172"
   },
   {
    "name": "Shadow Dialga",
